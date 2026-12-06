@@ -3295,3 +3295,12 @@ t,temperature_f,wind_direction,short_forecast,is_daytime,wind_speed_mph
 2026-12-12 19:00:00+00:00,59,SE,Sunny,True,6.0
 2026-12-12 20:00:00+00:00,60,SE,Sunny,True,5.0
 2026-12-12 21:00:00+00:00,59,S,Sunny,True,5.0
+2026-12-12 22:00:00+00:00,56,S,Sunny,True,3.0
+2026-12-12 23:00:00+00:00,54,S,Clear,False,2.0
+2026-12-13 00:00:00+00:00,52,S,Mostly Clear,False,1.0
+2026-12-13 01:00:00+00:00,52,S,Mostly Clear,False,1.0
+2026-12-13 02:00:00+00:00,51,S,Mostly Clear,False,1.0
+2026-12-13 03:00:00+00:00,50,S,Mostly Clear,False,1.0
+2026-12-13 04:00:00+00:00,50,S,Mostly Clear,False,1.0
+2026-12-13 05:00:00+00:00,50,S,Mostly Clear,False,1.0
+2026-12-13 06:00:00+00:00,50,S,Mostly Clear,False,1.0
