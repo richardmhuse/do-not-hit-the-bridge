@@ -3637,3 +3637,7 @@ t,temperature_f,wind_direction,short_forecast,is_daytime,wind_speed_mph
 2026-12-27 01:00:00+00:00,46,W,Mostly Clear,False,3.0
 2026-12-27 02:00:00+00:00,45,NW,Mostly Clear,False,3.0
 2026-12-27 03:00:00+00:00,44,NW,Mostly Clear,False,3.0
+2026-12-27 04:00:00+00:00,44,NW,Mostly Clear,False,2.0
+2026-12-27 05:00:00+00:00,43,NW,Mostly Clear,False,3.0
+2026-12-27 06:00:00+00:00,42,NW,Partly Cloudy,False,3.0
+2026-12-27 07:00:00+00:00,42,NW,Partly Cloudy,False,3.0
