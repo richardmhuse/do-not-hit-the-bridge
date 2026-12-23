@@ -3694,3 +3694,9 @@ t,temperature_f,wind_direction,short_forecast,is_daytime,wind_speed_mph
 2026-12-29 10:00:00+00:00,36,NW,Mostly Clear,False,5.0
 2026-12-29 11:00:00+00:00,36,NW,Sunny,True,5.0
 2026-12-29 12:00:00+00:00,36,NW,Sunny,True,5.0
+2026-12-29 13:00:00+00:00,39,NW,Sunny,True,6.0
+2026-12-29 14:00:00+00:00,42,NW,Sunny,True,7.0
+2026-12-29 15:00:00+00:00,46,NW,Sunny,True,7.0
+2026-12-29 16:00:00+00:00,49,NW,Sunny,True,7.0
+2026-12-29 17:00:00+00:00,51,NW,Sunny,True,8.0
+2026-12-29 18:00:00+00:00,53,NW,Sunny,True,8.0
