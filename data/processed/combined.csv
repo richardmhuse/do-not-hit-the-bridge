@@ -1,285 +1,4 @@
 t,measured_gauge_height_ft,tide_ft,temperature_f,wind_direction,short_forecast,is_daytime,wind_speed_mph,rain_inches,station,illumination,phase_angle,phase_name,rain_24h,rain_72h,rain_7d
-2026-11-28 05:00:10+00:00,2.28,2.373,50,NW,Partly Cloudy,False,5.0,0.0,KOAJ,0.8207,82.07,waning_gibbous,0.0,0.0,0.0
-2026-11-28 05:05:10+00:00,2.21,2.373,50,NW,Partly Cloudy,False,5.0,0.0,KILM,0.8207,82.07,waning_gibbous,0.0,0.0,0.0
-2026-11-28 05:10:10+00:00,2.14,2.373,50,NW,Partly Cloudy,False,5.0,0.0,KW40,0.8207,82.07,waning_gibbous,0.0,0.0,0.0
-2026-11-28 05:15:10+00:00,2.07,2.373,50,NW,Partly Cloudy,False,5.0,0.0,KW40,0.8207,82.07,waning_gibbous,0.0,0.0,0.0
-2026-11-28 05:20:10+00:00,2.03,2.373,50,NW,Partly Cloudy,False,5.0,0.0,KOAJ,0.8207,82.07,waning_gibbous,0.0,0.0,0.0
-2026-11-28 05:25:10+00:00,1.94,2.373,50,NW,Partly Cloudy,False,5.0,0.0,KOAJ,0.8207,82.07,waning_gibbous,0.0,0.0,0.0
-2026-11-28 05:30:10+00:00,1.89,1.309,50,NW,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.8169,81.69,waning_gibbous,0.0,0.0,0.0
-2026-11-28 05:35:10+00:00,1.82,1.309,50,NW,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.8169,81.69,waning_gibbous,0.0,0.0,0.0
-2026-11-28 05:40:10+00:00,1.75,1.309,50,NW,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.8169,81.69,waning_gibbous,0.0,0.0,0.0
-2026-11-28 05:45:10+00:00,1.69,1.309,50,NW,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.8169,81.69,waning_gibbous,0.0,0.0,0.0
-2026-11-28 05:50:10+00:00,1.64,1.309,50,NW,Slight Chance Rain Showers,False,5.0,0.0,KILM,0.8169,81.69,waning_gibbous,0.0,0.0,0.0
-2026-11-28 05:55:10+00:00,1.57,1.309,50,NW,Slight Chance Rain Showers,False,5.0,0.0,KFBG,0.8169,81.69,waning_gibbous,0.0,0.0,0.0
-2026-11-28 06:00:10+00:00,1.51,1.309,50,NW,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.8169,81.69,waning_gibbous,0.0,0.0,0.0
-2026-11-28 06:05:10+00:00,1.42,1.309,50,NW,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.8169,81.69,waning_gibbous,0.0,0.0,0.0
-2026-11-28 06:10:10+00:00,1.36,1.309,50,NW,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.8169,81.69,waning_gibbous,0.0,0.0,0.0
-2026-11-28 06:15:10+00:00,1.29,1.309,50,NW,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.8169,81.69,waning_gibbous,0.0,0.0,0.0
-2026-11-28 06:20:10+00:00,1.23,1.309,50,NW,Slight Chance Rain Showers,False,5.0,0.0,KILM,0.8169,81.69,waning_gibbous,0.0,0.0,0.0
-2026-11-28 06:25:10+00:00,1.17,1.309,50,NW,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.8169,81.69,waning_gibbous,0.0,0.0,0.0
-2026-11-28 06:30:10+00:00,1.0699999999999998,0.392,49,NW,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.8131,81.31,waning_gibbous,0.0,0.0,0.0
-2026-11-28 06:35:10+00:00,1.0,0.392,49,NW,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.8131,81.31,waning_gibbous,0.0,0.0,0.0
-2026-11-28 06:40:10+00:00,0.94,0.392,49,NW,Slight Chance Rain Showers,False,5.0,0.0,KILM,0.8131,81.31,waning_gibbous,0.0,0.0,0.0
-2026-11-28 06:45:10+00:00,0.8600000000000001,0.392,49,NW,Slight Chance Rain Showers,False,5.0,0.0,KILM,0.8131,81.31,waning_gibbous,0.0,0.0,0.0
-2026-11-28 06:50:10+00:00,0.8200000000000001,0.392,49,NW,Slight Chance Rain Showers,False,5.0,0.0,KILM,0.8131,81.31,waning_gibbous,0.0,0.0,0.0
-2026-11-28 06:55:10+00:00,0.73,0.392,49,NW,Slight Chance Rain Showers,False,5.0,0.0,KFBG,0.8131,81.31,waning_gibbous,0.0,0.0,0.0
-2026-11-28 07:00:10+00:00,0.6699999999999999,0.392,49,NW,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.8131,81.31,waning_gibbous,0.0,0.0,0.0
-2026-11-28 07:05:10+00:00,0.5900000000000001,0.392,49,NW,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.8131,81.31,waning_gibbous,0.0,0.0,0.0
-2026-11-28 07:10:10+00:00,0.51,0.392,49,NW,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.8131,81.31,waning_gibbous,0.0,0.0,0.0
-2026-11-28 07:15:10+00:00,0.4399999999999999,0.392,49,NW,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.8131,81.31,waning_gibbous,0.0,0.0,0.0
-2026-11-28 07:20:10+00:00,0.3600000000000001,0.392,49,NW,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.8131,81.31,waning_gibbous,0.0,0.0,0.0
-2026-11-28 07:25:10+00:00,0.29,0.392,49,NW,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.8131,81.31,waning_gibbous,0.0,0.0,0.0
-2026-11-28 07:30:10+00:00,0.2199999999999999,-0.154,48,NW,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.8092,80.92,waning_gibbous,0.0,0.0,0.0
-2026-11-28 07:35:10+00:00,0.1699999999999999,-0.154,48,NW,Slight Chance Rain Showers,False,5.0,0.0,KSUT,0.8092,80.92,waning_gibbous,0.0,0.0,0.0
-2026-11-28 07:40:10+00:00,0.1399999999999999,-0.154,48,NW,Slight Chance Rain Showers,False,5.0,0.0,KSUT,0.8092,80.92,waning_gibbous,0.0,0.0,0.0
-2026-11-28 07:45:10+00:00,0.1,-0.154,48,NW,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.8092,80.92,waning_gibbous,0.0,0.0,0.0
-2026-11-28 07:50:10+00:00,0.08,-0.154,48,NW,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.8092,80.92,waning_gibbous,0.0,0.0,0.0
-2026-11-28 07:55:10+00:00,0.06,-0.154,48,NW,Slight Chance Rain Showers,False,5.0,0.0,KFBG,0.8092,80.92,waning_gibbous,0.0,0.0,0.0
-2026-11-28 08:00:10+00:00,0.05,-0.154,48,NW,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.8092,80.92,waning_gibbous,0.0,0.0,0.0
-2026-11-28 08:05:10+00:00,0.03,-0.154,48,NW,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.8092,80.92,waning_gibbous,0.0,0.0,0.0
-2026-11-28 08:10:10+00:00,0.03,-0.154,48,NW,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.8092,80.92,waning_gibbous,0.0,0.0,0.0
-2026-11-28 08:20:10+00:00,0.02,-0.154,48,NW,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.8092,80.92,waning_gibbous,0.0,0.0,0.0
-2026-11-28 08:25:10+00:00,0.02,-0.154,48,NW,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.8092,80.92,waning_gibbous,0.0,0.0,0.0
-2026-11-28 08:35:10+00:00,0.02,-0.149,47,NW,Slight Chance Rain Showers,False,6.0,0.0,KW40,0.8054,80.54,waning_gibbous,0.0,0.0,0.0
-2026-11-28 08:40:10+00:00,0.02,-0.149,47,NW,Slight Chance Rain Showers,False,6.0,0.0,KOAJ,0.8054,80.54,waning_gibbous,0.0,0.0,0.0
-2026-11-28 08:45:10+00:00,0.02,-0.149,47,NW,Slight Chance Rain Showers,False,6.0,0.0,KOAJ,0.8054,80.54,waning_gibbous,0.0,0.0,0.0
-2026-11-28 08:50:10+00:00,0.01,-0.149,47,NW,Slight Chance Rain Showers,False,6.0,0.0,KW40,0.8054,80.54,waning_gibbous,0.0,0.0,0.0
-2026-11-28 08:55:10+00:00,0.02,-0.149,47,NW,Slight Chance Rain Showers,False,6.0,0.0,KW40,0.8054,80.54,waning_gibbous,0.0,0.0,0.0
-2026-11-28 09:00:10+00:00,0.01,-0.149,47,NW,Slight Chance Rain Showers,False,6.0,0.0,KW40,0.8054,80.54,waning_gibbous,0.0,0.0,0.0
-2026-11-28 09:05:10+00:00,0.02,-0.149,47,NW,Slight Chance Rain Showers,False,6.0,0.0,KW40,0.8054,80.54,waning_gibbous,0.0,0.0,0.0
-2026-11-28 09:10:10+00:00,0.01,-0.149,47,NW,Slight Chance Rain Showers,False,6.0,0.0,KW40,0.8054,80.54,waning_gibbous,0.0,0.0,0.0
-2026-11-28 09:15:10+00:00,0.01,-0.149,47,NW,Slight Chance Rain Showers,False,6.0,0.0,KW40,0.8054,80.54,waning_gibbous,0.0,0.0,0.0
-2026-11-28 09:20:10+00:00,0.0,-0.149,47,NW,Slight Chance Rain Showers,False,6.0,0.0,KOAJ,0.8054,80.54,waning_gibbous,0.0,0.0,0.0
-2026-11-28 09:25:10+00:00,0.01,-0.149,47,NW,Slight Chance Rain Showers,False,6.0,0.0,KOAJ,0.8054,80.54,waning_gibbous,0.0,0.0,0.0
-2026-11-28 09:30:10+00:00,0.01,0.471,46,NW,Slight Chance Rain Showers,False,6.0,0.0,KOAJ,0.8015,80.15,waning_gibbous,0.0,0.0,0.0
-2026-11-28 09:35:10+00:00,0.01,0.471,46,NW,Slight Chance Rain Showers,False,6.0,0.0,KW40,0.8015,80.15,waning_gibbous,0.0,0.0,0.0
-2026-11-28 09:40:10+00:00,0.02,0.471,46,NW,Slight Chance Rain Showers,False,6.0,0.0,KOAJ,0.8015,80.15,waning_gibbous,0.0,0.0,0.0
-2026-11-28 09:45:10+00:00,0.02,0.471,46,NW,Slight Chance Rain Showers,False,6.0,0.0,KOAJ,0.8015,80.15,waning_gibbous,0.0,0.0,0.0
-2026-11-28 09:50:10+00:00,0.01,0.471,46,NW,Slight Chance Rain Showers,False,6.0,0.0,KILM,0.8015,80.15,waning_gibbous,0.0,0.0,0.0
-2026-11-28 09:55:10+00:00,0.01,0.471,46,NW,Slight Chance Rain Showers,False,6.0,0.0,KFBG,0.8015,80.15,waning_gibbous,0.0,0.0,0.0
-2026-11-28 10:00:10+00:00,0.02,0.471,46,NW,Slight Chance Rain Showers,False,6.0,0.0,KOAJ,0.8015,80.15,waning_gibbous,0.0,0.0,0.0
-2026-11-28 10:05:10+00:00,0.02,0.471,46,NW,Slight Chance Rain Showers,False,6.0,0.0,KOAJ,0.8015,80.15,waning_gibbous,0.0,0.0,0.0
-2026-11-28 10:10:10+00:00,0.01,0.471,46,NW,Slight Chance Rain Showers,False,6.0,0.0,KW40,0.8015,80.15,waning_gibbous,0.0,0.0,0.0
-2026-11-28 10:15:10+00:00,0.0,0.471,46,NW,Slight Chance Rain Showers,False,6.0,0.0,KW40,0.8015,80.15,waning_gibbous,0.0,0.0,0.0
-2026-11-28 10:20:10+00:00,0.01,0.471,46,NW,Slight Chance Rain Showers,False,6.0,0.0,KW40,0.8015,80.15,waning_gibbous,0.0,0.0,0.0
-2026-11-28 10:25:10+00:00,0.01,0.471,46,NW,Slight Chance Rain Showers,False,6.0,0.0,KW40,0.8015,80.15,waning_gibbous,0.0,0.0,0.0
-2026-11-28 10:30:10+00:00,0.01,1.559,46,NW,Slight Chance Rain Showers,True,6.0,0.0,KW40,0.7975,79.75,waning_gibbous,0.0,0.0,0.0
-2026-11-28 10:35:10+00:00,0.01,1.559,46,NW,Slight Chance Rain Showers,True,6.0,0.0,KW40,0.7975,79.75,waning_gibbous,0.0,0.0,0.0
-2026-11-28 10:40:10+00:00,0.01,1.559,46,NW,Slight Chance Rain Showers,True,6.0,0.0,KW40,0.7975,79.75,waning_gibbous,0.0,0.0,0.0
-2026-11-28 10:45:10+00:00,0.01,1.559,46,NW,Slight Chance Rain Showers,True,6.0,0.0,KFBG,0.7975,79.75,waning_gibbous,0.0,0.0,0.0
-2026-11-28 10:50:10+00:00,0.02,1.559,46,NW,Slight Chance Rain Showers,True,6.0,0.0,KFBG,0.7975,79.75,waning_gibbous,0.0,0.0,0.0
-2026-11-28 10:55:10+00:00,0.02,1.559,46,NW,Slight Chance Rain Showers,True,6.0,0.0,KFBG,0.7975,79.75,waning_gibbous,0.0,0.0,0.0
-2026-11-28 11:00:10+00:00,0.04,1.559,46,NW,Slight Chance Rain Showers,True,6.0,0.0,KOAJ,0.7975,79.75,waning_gibbous,0.0,0.0,0.0
-2026-11-28 11:05:10+00:00,0.07,1.559,46,NW,Slight Chance Rain Showers,True,6.0,0.0,KOAJ,0.7975,79.75,waning_gibbous,0.0,0.0,0.0
-2026-11-28 11:10:10+00:00,0.1200000000000001,1.559,46,NW,Slight Chance Rain Showers,True,6.0,0.0,KW40,0.7975,79.75,waning_gibbous,0.0,0.0,0.0
-2026-11-28 11:15:10+00:00,0.26,1.559,46,NW,Slight Chance Rain Showers,True,6.0,0.0,KW40,0.7975,79.75,waning_gibbous,0.0,0.0,0.0
-2026-11-28 11:20:10+00:00,0.3400000000000001,1.559,46,NW,Slight Chance Rain Showers,True,6.0,0.0,KW40,0.7975,79.75,waning_gibbous,0.0,0.0,0.0
-2026-11-28 11:25:10+00:00,0.4099999999999999,1.559,46,NW,Slight Chance Rain Showers,True,6.0,0.0,KOAJ,0.7975,79.75,waning_gibbous,0.0,0.0,0.0
-2026-11-28 11:30:10+00:00,0.4599999999999999,2.818,46,NW,Slight Chance Rain Showers,True,5.0,0.0,KOAJ,0.7936,79.36,waning_gibbous,0.0,0.0,0.0
-2026-11-28 11:35:10+00:00,0.54,2.818,46,NW,Slight Chance Rain Showers,True,5.0,0.0,KOAJ,0.7936,79.36,waning_gibbous,0.0,0.0,0.0
-2026-11-28 11:40:10+00:00,0.6000000000000001,2.818,46,NW,Slight Chance Rain Showers,True,5.0,0.0,KFBG,0.7936,79.36,waning_gibbous,0.0,0.0,0.0
-2026-11-28 11:45:10+00:00,0.6799999999999999,2.818,46,NW,Slight Chance Rain Showers,True,5.0,0.0,KOAJ,0.7936,79.36,waning_gibbous,0.0,0.0,0.0
-2026-11-28 11:50:12+00:00,0.73,2.818,46,NW,Slight Chance Rain Showers,True,5.0,0.0,KOAJ,0.7936,79.36,waning_gibbous,0.0,0.0,0.0
-2026-11-28 11:55:10+00:00,0.81,2.818,46,NW,Slight Chance Rain Showers,True,5.0,0.0,KSSC,0.7936,79.36,waning_gibbous,0.0,0.0,0.0
-2026-11-28 12:00:10+00:00,0.8799999999999999,2.818,46,NW,Slight Chance Rain Showers,True,5.0,0.0,KOAJ,0.7936,79.36,waning_gibbous,0.0,0.0,0.0
-2026-11-28 12:05:10+00:00,0.95,2.818,46,NW,Slight Chance Rain Showers,True,5.0,0.0,KOAJ,0.7936,79.36,waning_gibbous,0.0,0.0,0.0
-2026-11-28 12:10:10+00:00,1.02,2.818,46,NW,Slight Chance Rain Showers,True,5.0,0.0,KW40,0.7936,79.36,waning_gibbous,0.0,0.0,0.0
-2026-11-28 12:15:10+00:00,1.1,2.818,46,NW,Slight Chance Rain Showers,True,5.0,0.0,KW40,0.7936,79.36,waning_gibbous,0.0,0.0,0.0
-2026-11-28 12:20:10+00:00,1.2,2.818,46,NW,Slight Chance Rain Showers,True,5.0,0.0,KOAJ,0.7936,79.36,waning_gibbous,0.0,0.0,0.0
-2026-11-28 12:25:10+00:00,1.28,2.818,46,NW,Slight Chance Rain Showers,True,5.0,0.0,KOAJ,0.7936,79.36,waning_gibbous,0.0,0.0,0.0
-2026-11-28 12:30:10+00:00,1.38,3.956,49,NW,Slight Chance Rain Showers,True,5.0,0.0,KOAJ,0.7896,78.96,waning_gibbous,0.0,0.0,0.0
-2026-11-28 12:35:10+00:00,1.46,3.956,49,NW,Slight Chance Rain Showers,True,5.0,0.0,KOAJ,0.7896,78.96,waning_gibbous,0.0,0.0,0.0
-2026-11-28 12:40:10+00:00,1.56,3.956,49,NW,Slight Chance Rain Showers,True,5.0,0.0,KOAJ,0.7896,78.96,waning_gibbous,0.0,0.0,0.0
-2026-11-28 12:45:10+00:00,1.64,3.956,49,NW,Slight Chance Rain Showers,True,5.0,0.0,KOAJ,0.7896,78.96,waning_gibbous,0.0,0.0,0.0
-2026-11-28 12:50:10+00:00,1.77,3.956,49,NW,Slight Chance Rain Showers,True,5.0,0.0,KOAJ,0.7896,78.96,waning_gibbous,0.0,0.0,0.0
-2026-11-28 12:55:10+00:00,1.88,3.956,49,NW,Slight Chance Rain Showers,True,5.0,0.0,KOAJ,0.7896,78.96,waning_gibbous,0.0,0.0,0.0
-2026-11-28 13:00:10+00:00,1.97,3.956,49,NW,Slight Chance Rain Showers,True,5.0,0.0,KOAJ,0.7896,78.96,waning_gibbous,0.0,0.0,0.0
-2026-11-28 13:05:10+00:00,2.05,3.956,49,NW,Slight Chance Rain Showers,True,5.0,0.0,KOAJ,0.7896,78.96,waning_gibbous,0.0,0.0,0.0
-2026-11-28 13:10:10+00:00,2.16,3.956,49,NW,Slight Chance Rain Showers,True,5.0,0.0,KOAJ,0.7896,78.96,waning_gibbous,0.0,0.0,0.0
-2026-11-28 13:15:10+00:00,2.25,3.956,49,NW,Slight Chance Rain Showers,True,5.0,0.0,KFBG,0.7896,78.96,waning_gibbous,0.0,0.0,0.0
-2026-11-28 13:20:10+00:00,2.36,3.956,49,NW,Slight Chance Rain Showers,True,5.0,0.0,KFBG,0.7896,78.96,waning_gibbous,0.0,0.0,0.0
-2026-11-28 13:25:10+00:00,2.44,3.956,49,NW,Slight Chance Rain Showers,True,5.0,0.0,KOAJ,0.7896,78.96,waning_gibbous,0.0,0.0,0.0
-2026-11-28 13:30:10+00:00,2.52,4.758,53,NW,Slight Chance Rain Showers,True,5.0,0.0,KOAJ,0.7856,78.56,waning_gibbous,0.0,0.0,0.0
-2026-11-28 13:35:10+00:00,2.62,4.758,53,NW,Slight Chance Rain Showers,True,5.0,0.0,KW40,0.7856,78.56,waning_gibbous,0.0,0.0,0.0
-2026-11-28 13:40:10+00:00,2.69,4.758,53,NW,Slight Chance Rain Showers,True,5.0,0.0,KOAJ,0.7856,78.56,waning_gibbous,0.0,0.0,0.0
-2026-11-28 13:45:10+00:00,2.79,4.758,53,NW,Slight Chance Rain Showers,True,5.0,0.0,KOAJ,0.7856,78.56,waning_gibbous,0.0,0.0,0.0
-2026-11-28 13:50:10+00:00,2.89,4.758,53,NW,Slight Chance Rain Showers,True,5.0,0.0,KOAJ,0.7856,78.56,waning_gibbous,0.0,0.0,0.0
-2026-11-28 13:55:10+00:00,2.98,4.758,53,NW,Slight Chance Rain Showers,True,5.0,0.0,KW40,0.7856,78.56,waning_gibbous,0.0,0.0,0.0
-2026-11-28 14:00:10+00:00,3.0700000000000003,4.758,53,NW,Slight Chance Rain Showers,True,5.0,0.0,KW40,0.7856,78.56,waning_gibbous,0.0,0.0,0.0
-2026-11-28 14:05:10+00:00,3.14,4.758,53,NW,Slight Chance Rain Showers,True,5.0,0.0,KW40,0.7856,78.56,waning_gibbous,0.0,0.0,0.0
-2026-11-28 14:10:10+00:00,3.2,4.758,53,NW,Slight Chance Rain Showers,True,5.0,0.0,KW40,0.7856,78.56,waning_gibbous,0.0,0.0,0.0
-2026-11-28 14:15:10+00:00,3.29,4.758,53,NW,Slight Chance Rain Showers,True,5.0,0.0,KW40,0.7856,78.56,waning_gibbous,0.0,0.0,0.0
-2026-11-28 14:20:10+00:00,3.38,4.758,53,NW,Slight Chance Rain Showers,True,5.0,0.0,KOAJ,0.7856,78.56,waning_gibbous,0.0,0.0,0.0
-2026-11-28 14:25:10+00:00,3.45,4.758,53,NW,Slight Chance Rain Showers,True,5.0,0.0,KOAJ,0.7856,78.56,waning_gibbous,0.0,0.0,0.0
-2026-11-28 14:30:10+00:00,3.51,5.054,57,NW,Slight Chance Rain Showers,True,6.0,0.0,KOAJ,0.7816,78.16,waning_gibbous,0.0,0.0,0.0
-2026-11-28 14:35:10+00:00,3.6,5.054,57,NW,Slight Chance Rain Showers,True,6.0,0.0,KW40,0.7816,78.16,waning_gibbous,0.0,0.0,0.0
-2026-11-28 14:40:10+00:00,3.7,5.054,57,NW,Slight Chance Rain Showers,True,6.0,0.0,KW40,0.7816,78.16,waning_gibbous,0.0,0.0,0.0
-2026-11-28 14:45:10+00:00,3.8,5.054,57,NW,Slight Chance Rain Showers,True,6.0,0.0,KILM,0.7816,78.16,waning_gibbous,0.0,0.0,0.0
-2026-11-28 14:50:10+00:00,3.88,5.054,57,NW,Slight Chance Rain Showers,True,6.0,0.0,KILM,0.7816,78.16,waning_gibbous,0.0,0.0,0.0
-2026-11-28 14:55:10+00:00,3.94,5.054,57,NW,Slight Chance Rain Showers,True,6.0,0.0,KFBG,0.7816,78.16,waning_gibbous,0.0,0.0,0.0
-2026-11-28 15:00:10+00:00,4.01,5.054,57,NW,Slight Chance Rain Showers,True,6.0,0.0,KOAJ,0.7816,78.16,waning_gibbous,0.0,0.0,0.0
-2026-11-28 15:05:10+00:00,4.109999999999999,5.054,57,NW,Slight Chance Rain Showers,True,6.0,0.0,KOAJ,0.7816,78.16,waning_gibbous,0.0,0.0,0.0
-2026-11-28 15:10:10+00:00,4.2,5.054,57,NW,Slight Chance Rain Showers,True,6.0,0.0,KW40,0.7816,78.16,waning_gibbous,0.0,0.0,0.0
-2026-11-28 15:15:10+00:00,4.279999999999999,5.054,57,NW,Slight Chance Rain Showers,True,6.0,0.0,KW40,0.7816,78.16,waning_gibbous,0.0,0.0,0.0
-2026-11-28 15:20:10+00:00,4.359999999999999,5.054,57,NW,Slight Chance Rain Showers,True,6.0,0.0,KOAJ,0.7816,78.16,waning_gibbous,0.0,0.0,0.0
-2026-11-28 15:25:10+00:00,4.4,5.054,57,NW,Slight Chance Rain Showers,True,6.0,0.0,KOAJ,0.7816,78.16,waning_gibbous,0.0,0.0,0.0
-2026-11-28 15:30:10+00:00,4.44,4.747,59,NW,Slight Chance Rain Showers,True,7.0,0.0,KOAJ,0.7775,77.75,waning_gibbous,0.0,0.0,0.0
-2026-11-28 15:35:10+00:00,4.5,4.747,59,NW,Slight Chance Rain Showers,True,7.0,0.0,KW40,0.7775,77.75,waning_gibbous,0.0,0.0,0.0
-2026-11-28 15:40:10+00:00,4.5600000000000005,4.747,59,NW,Slight Chance Rain Showers,True,7.0,0.0,KOAJ,0.7775,77.75,waning_gibbous,0.0,0.0,0.0
-2026-11-28 15:45:10+00:00,4.57,4.747,59,NW,Slight Chance Rain Showers,True,7.0,0.0,KOAJ,0.7775,77.75,waning_gibbous,0.0,0.0,0.0
-2026-11-28 15:50:10+00:00,4.5600000000000005,4.747,59,NW,Slight Chance Rain Showers,True,7.0,0.0,KILM,0.7775,77.75,waning_gibbous,0.0,0.0,0.0
-2026-11-28 15:55:10+00:00,4.609999999999999,4.747,59,NW,Slight Chance Rain Showers,True,7.0,0.0,KFBG,0.7775,77.75,waning_gibbous,0.0,0.0,0.0
-2026-11-28 16:00:10+00:00,4.65,4.747,59,NW,Slight Chance Rain Showers,True,7.0,0.0,KOAJ,0.7775,77.75,waning_gibbous,0.0,0.0,0.0
-2026-11-28 16:05:10+00:00,4.609999999999999,4.747,59,NW,Slight Chance Rain Showers,True,7.0,0.0,KOAJ,0.7775,77.75,waning_gibbous,0.0,0.0,0.0
-2026-11-28 16:10:10+00:00,4.62,4.747,59,NW,Slight Chance Rain Showers,True,7.0,0.0,KW40,0.7775,77.75,waning_gibbous,0.0,0.0,0.0
-2026-11-28 16:15:10+00:00,4.62,4.747,59,NW,Slight Chance Rain Showers,True,7.0,0.0,KW40,0.7775,77.75,waning_gibbous,0.0,0.0,0.0
-2026-11-28 16:20:10+00:00,4.6,4.747,59,NW,Slight Chance Rain Showers,True,7.0,0.0,KFBG,0.7775,77.75,waning_gibbous,0.0,0.0,0.0
-2026-11-28 16:25:10+00:00,4.5600000000000005,4.747,59,NW,Slight Chance Rain Showers,True,7.0,0.0,KFBG,0.7775,77.75,waning_gibbous,0.0,0.0,0.0
-2026-11-28 16:30:10+00:00,4.55,3.909,61,W,Slight Chance Rain Showers,True,7.0,0.0,KW40,0.7735,77.35,waning_gibbous,0.0,0.0,0.0
-2026-11-28 16:35:10+00:00,4.529999999999999,3.909,61,W,Slight Chance Rain Showers,True,7.0,0.0,KW40,0.7735,77.35,waning_gibbous,0.0,0.0,0.0
-2026-11-28 16:40:10+00:00,4.48,3.909,61,W,Slight Chance Rain Showers,True,7.0,0.0,KOAJ,0.7735,77.35,waning_gibbous,0.0,0.0,0.0
-2026-11-28 16:45:10+00:00,4.46,3.909,61,W,Slight Chance Rain Showers,True,7.0,0.0,KOAJ,0.7735,77.35,waning_gibbous,0.0,0.0,0.0
-2026-11-28 16:50:10+00:00,4.4,3.909,61,W,Slight Chance Rain Showers,True,7.0,0.0,KOAJ,0.7735,77.35,waning_gibbous,0.0,0.0,0.0
-2026-11-28 16:55:10+00:00,4.33,3.909,61,W,Slight Chance Rain Showers,True,7.0,0.0,KFBG,0.7735,77.35,waning_gibbous,0.0,0.0,0.0
-2026-11-28 17:00:10+00:00,4.32,3.909,61,W,Slight Chance Rain Showers,True,7.0,0.0,KOAJ,0.7735,77.35,waning_gibbous,0.0,0.0,0.0
-2026-11-28 17:05:10+00:00,4.26,3.909,61,W,Slight Chance Rain Showers,True,7.0,0.0,KOAJ,0.7735,77.35,waning_gibbous,0.0,0.0,0.0
-2026-11-28 17:10:10+00:00,4.21,3.909,61,W,Slight Chance Rain Showers,True,7.0,0.0,KOAJ,0.7735,77.35,waning_gibbous,0.0,0.0,0.0
-2026-11-28 17:15:10+00:00,4.15,3.909,61,W,Slight Chance Rain Showers,True,7.0,0.0,KW40,0.7735,77.35,waning_gibbous,0.0,0.0,0.0
-2026-11-28 17:20:10+00:00,4.07,3.909,61,W,Slight Chance Rain Showers,True,7.0,0.0,KOAJ,0.7735,77.35,waning_gibbous,0.0,0.0,0.0
-2026-11-28 17:25:10+00:00,4.01,3.909,61,W,Slight Chance Rain Showers,True,7.0,0.0,KOAJ,0.7735,77.35,waning_gibbous,0.0,0.0,0.0
-2026-11-28 17:30:10+00:00,3.96,2.779,62,W,Slight Chance Rain Showers,True,8.0,0.0,KOAJ,0.7694,76.94,waning_gibbous,0.0,0.0,0.0
-2026-11-28 17:35:10+00:00,3.85,2.779,62,W,Slight Chance Rain Showers,True,8.0,0.0,KW40,0.7694,76.94,waning_gibbous,0.0,0.0,0.0
-2026-11-28 17:40:10+00:00,3.77,2.779,62,W,Slight Chance Rain Showers,True,8.0,0.0,KOAJ,0.7694,76.94,waning_gibbous,0.0,0.0,0.0
-2026-11-28 17:45:10+00:00,3.7,2.779,62,W,Slight Chance Rain Showers,True,8.0,0.0,KOAJ,0.7694,76.94,waning_gibbous,0.0,0.0,0.0
-2026-11-28 17:50:10+00:00,3.62,2.779,62,W,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.7694,76.94,waning_gibbous,0.0,0.0,0.0
-2026-11-28 17:55:10+00:00,3.56,2.779,62,W,Slight Chance Rain Showers,True,8.0,0.0,KSSC,0.7694,76.94,waning_gibbous,0.0,0.0,0.0
-2026-11-28 18:00:10+00:00,3.45,2.779,62,W,Slight Chance Rain Showers,True,8.0,0.0,KOAJ,0.7694,76.94,waning_gibbous,0.0,0.0,0.0
-2026-11-28 18:05:10+00:00,3.3600000000000003,2.779,62,W,Slight Chance Rain Showers,True,8.0,0.0,KOAJ,0.7694,76.94,waning_gibbous,0.0,0.0,0.0
-2026-11-28 18:10:10+00:00,3.27,2.779,62,W,Slight Chance Rain Showers,True,8.0,0.0,KOAJ,0.7694,76.94,waning_gibbous,0.0,0.0,0.0
-2026-11-28 18:15:10+00:00,3.2,2.779,62,W,Slight Chance Rain Showers,True,8.0,0.0,KW40,0.7694,76.94,waning_gibbous,0.0,0.0,0.0
-2026-11-28 18:20:10+00:00,3.1100000000000003,2.779,62,W,Slight Chance Rain Showers,True,8.0,0.0,KOAJ,0.7694,76.94,waning_gibbous,0.0,0.0,0.0
-2026-11-28 18:25:10+00:00,3.03,2.779,62,W,Slight Chance Rain Showers,True,8.0,0.0,KFBG,0.7694,76.94,waning_gibbous,0.0,0.0,0.0
-2026-11-28 18:30:10+00:00,2.94,1.631,63,W,Slight Chance Rain Showers,True,8.0,0.0,KW40,0.7653,76.53,waning_gibbous,0.0,0.0,0.0
-2026-11-28 18:35:10+00:00,2.89,1.631,63,W,Slight Chance Rain Showers,True,8.0,0.0,KW40,0.7653,76.53,waning_gibbous,0.0,0.0,0.0
-2026-11-28 18:40:10+00:00,2.78,1.631,63,W,Slight Chance Rain Showers,True,8.0,0.0,KOAJ,0.7653,76.53,waning_gibbous,0.0,0.0,0.0
-2026-11-28 18:45:10+00:00,2.7,1.631,63,W,Slight Chance Rain Showers,True,8.0,0.0,KOAJ,0.7653,76.53,waning_gibbous,0.0,0.0,0.0
-2026-11-28 18:55:10+00:00,4.71,1.631,63,W,Slight Chance Rain Showers,True,8.0,0.0,KSSC,0.7653,76.53,waning_gibbous,0.0,0.0,0.0
-2026-11-28 19:05:10+00:00,2.43,1.631,63,W,Slight Chance Rain Showers,True,8.0,0.0,KOAJ,0.7653,76.53,waning_gibbous,0.0,0.0,0.0
-2026-11-28 19:10:10+00:00,2.37,1.631,63,W,Slight Chance Rain Showers,True,8.0,0.0,KSUT,0.7653,76.53,waning_gibbous,0.0,0.0,0.0
-2026-11-28 19:15:10+00:00,2.3,1.631,63,W,Slight Chance Rain Showers,True,8.0,0.0,KSUT,0.7653,76.53,waning_gibbous,0.0,0.0,0.0
-2026-11-28 19:20:10+00:00,2.22,1.631,63,W,Slight Chance Rain Showers,True,8.0,0.0,KOAJ,0.7653,76.53,waning_gibbous,0.0,0.0,0.0
-2026-11-28 19:25:10+00:00,2.15,1.631,63,W,Slight Chance Rain Showers,True,8.0,0.0,KOAJ,0.7653,76.53,waning_gibbous,0.0,0.0,0.0
-2026-11-28 19:30:10+00:00,2.08,0.688,64,W,Slight Chance Rain Showers,True,8.0,0.0,KOAJ,0.7611,76.11,waning_gibbous,0.0,0.0,0.0
-2026-11-28 19:35:10+00:00,2.01,0.688,64,W,Slight Chance Rain Showers,True,8.0,0.0,KW40,0.7611,76.11,waning_gibbous,0.0,0.0,0.0
-2026-11-28 19:40:10+00:00,1.93,0.688,64,W,Slight Chance Rain Showers,True,8.0,0.0,KOAJ,0.7611,76.11,waning_gibbous,0.0,0.0,0.0
-2026-11-28 19:45:10+00:00,1.86,0.688,64,W,Slight Chance Rain Showers,True,8.0,0.0,KOAJ,0.7611,76.11,waning_gibbous,0.0,0.0,0.0
-2026-11-28 19:50:10+00:00,1.76,0.688,64,W,Slight Chance Rain Showers,True,8.0,0.0,KOAJ,0.7611,76.11,waning_gibbous,0.0,0.0,0.0
-2026-11-28 19:55:10+00:00,1.7,0.688,64,W,Slight Chance Rain Showers,True,8.0,0.0,KSSC,0.7611,76.11,waning_gibbous,0.0,0.0,0.0
-2026-11-28 20:00:10+00:00,1.6,0.688,64,W,Slight Chance Rain Showers,True,8.0,0.0,KOAJ,0.7611,76.11,waning_gibbous,0.0,0.0,0.0
-2026-11-28 20:05:10+00:00,1.55,0.688,64,W,Slight Chance Rain Showers,True,8.0,0.0,KOAJ,0.7611,76.11,waning_gibbous,0.0,0.0,0.0
-2026-11-28 20:10:10+00:00,1.47,0.688,64,W,Slight Chance Rain Showers,True,8.0,0.0,KW40,0.7611,76.11,waning_gibbous,0.0,0.0,0.0
-2026-11-28 20:15:10+00:00,1.39,0.688,64,W,Slight Chance Rain Showers,True,8.0,0.0,KW40,0.7611,76.11,waning_gibbous,0.0,0.0,0.0
-2026-11-28 20:20:10+00:00,1.31,0.688,64,W,Slight Chance Rain Showers,True,8.0,0.0,KW40,0.7611,76.11,waning_gibbous,0.0,0.0,0.0
-2026-11-28 20:25:10+00:00,1.23,0.688,64,W,Slight Chance Rain Showers,True,8.0,0.0,KW40,0.7611,76.11,waning_gibbous,0.0,0.0,0.0
-2026-11-28 20:30:10+00:00,1.16,0.135,63,W,Slight Chance Rain Showers,True,8.0,0.0,KW40,0.757,75.7,waning_gibbous,0.0,0.0,0.0
-2026-11-28 20:35:10+00:00,1.08,0.135,63,W,Slight Chance Rain Showers,True,8.0,0.0,KW40,0.757,75.7,waning_gibbous,0.0,0.0,0.0
-2026-11-28 20:40:10+00:00,1.01,0.135,63,W,Slight Chance Rain Showers,True,8.0,0.0,KOAJ,0.757,75.7,waning_gibbous,0.0,0.0,0.0
-2026-11-28 20:45:10+00:00,0.93,0.135,63,W,Slight Chance Rain Showers,True,8.0,0.0,KOAJ,0.757,75.7,waning_gibbous,0.0,0.0,0.0
-2026-11-28 20:50:10+00:00,0.8500000000000001,0.135,63,W,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.757,75.7,waning_gibbous,0.0,0.0,0.0
-2026-11-28 20:55:10+00:00,0.77,0.135,63,W,Slight Chance Rain Showers,True,8.0,0.0,KSSC,0.757,75.7,waning_gibbous,0.0,0.0,0.0
-2026-11-28 21:00:10+00:00,0.6799999999999999,0.135,63,W,Slight Chance Rain Showers,True,8.0,0.0,KOAJ,0.757,75.7,waning_gibbous,0.0,0.0,0.0
-2026-11-28 21:10:10+00:00,0.52,0.135,63,W,Slight Chance Rain Showers,True,8.0,0.0,KW40,0.757,75.7,waning_gibbous,0.0,0.0,0.0
-2026-11-28 21:20:10+00:00,0.3799999999999999,0.135,63,W,Slight Chance Rain Showers,True,8.0,0.0,KOAJ,0.757,75.7,waning_gibbous,0.0,0.0,0.0
-2026-11-28 21:25:10+00:00,0.32,0.135,63,W,Slight Chance Rain Showers,True,8.0,0.0,KOAJ,0.757,75.7,waning_gibbous,0.0,0.0,0.0
-2026-11-28 21:30:10+00:00,0.26,0.114,61,W,Slight Chance Rain Showers,True,7.0,0.0,KW40,0.7528,75.28,waning_gibbous,0.0,0.0,0.0
-2026-11-28 21:35:10+00:00,0.2099999999999999,0.114,61,W,Slight Chance Rain Showers,True,7.0,0.0,KW40,0.7528,75.28,waning_gibbous,0.0,0.0,0.0
-2026-11-28 21:40:10+00:00,0.1599999999999999,0.114,61,W,Slight Chance Rain Showers,True,7.0,0.0,KOAJ,0.7528,75.28,waning_gibbous,0.0,0.0,0.0
-2026-11-28 21:45:10+00:00,0.1200000000000001,0.114,61,W,Slight Chance Rain Showers,True,7.0,0.0,KOAJ,0.7528,75.28,waning_gibbous,0.0,0.0,0.0
-2026-11-28 21:50:10+00:00,0.1,0.114,61,W,Slight Chance Rain Showers,True,7.0,0.0,KILM,0.7528,75.28,waning_gibbous,0.0,0.0,0.0
-2026-11-28 21:55:10+00:00,0.07,0.114,61,W,Slight Chance Rain Showers,True,7.0,0.0,KSSC,0.7528,75.28,waning_gibbous,0.0,0.0,0.0
-2026-11-28 22:00:10+00:00,0.05,0.114,61,W,Slight Chance Rain Showers,True,7.0,0.0,KOAJ,0.7528,75.28,waning_gibbous,0.0,0.0,0.0
-2026-11-28 22:05:10+00:00,0.04,0.114,61,W,Slight Chance Rain Showers,True,7.0,0.0,KFBG,0.7528,75.28,waning_gibbous,0.0,0.0,0.0
-2026-11-28 22:10:10+00:00,0.02,0.114,61,W,Slight Chance Rain Showers,True,7.0,0.0,KFBG,0.7528,75.28,waning_gibbous,0.0,0.0,0.0
-2026-11-28 22:15:10+00:00,0.02,0.114,61,W,Slight Chance Rain Showers,True,7.0,0.0,KW40,0.7528,75.28,waning_gibbous,0.0,0.0,0.0
-2026-11-28 22:20:10+00:00,0.01,0.114,61,W,Slight Chance Rain Showers,True,7.0,0.0,KOAJ,0.7528,75.28,waning_gibbous,0.0,0.0,0.0
-2026-11-28 22:25:10+00:00,0.01,0.114,61,W,Slight Chance Rain Showers,True,7.0,0.0,KOAJ,0.7528,75.28,waning_gibbous,0.0,0.0,0.0
-2026-11-28 22:30:10+00:00,0.0,0.625,58,W,Slight Chance Rain Showers,False,6.0,0.0,KOAJ,0.7486,74.86,waning_gibbous,0.0,0.0,0.0
-2026-11-28 22:35:10+00:00,0.0,0.625,58,W,Slight Chance Rain Showers,False,6.0,0.0,KW40,0.7486,74.86,waning_gibbous,0.0,0.0,0.0
-2026-11-28 22:40:10+00:00,0.01,0.625,58,W,Slight Chance Rain Showers,False,6.0,0.0,KW40,0.7486,74.86,waning_gibbous,0.0,0.0,0.0
-2026-11-28 22:45:10+00:00,0.01,0.625,58,W,Slight Chance Rain Showers,False,6.0,0.0,KILM,0.7486,74.86,waning_gibbous,0.0,0.0,0.0
-2026-11-28 22:50:10+00:00,0.03,0.625,58,W,Slight Chance Rain Showers,False,6.0,0.0,KILM,0.7486,74.86,waning_gibbous,0.0,0.0,0.0
-2026-11-28 22:55:10+00:00,0.07,0.625,58,W,Slight Chance Rain Showers,False,6.0,0.0,KSSC,0.7486,74.86,waning_gibbous,0.0,0.0,0.0
-2026-11-28 23:00:10+00:00,0.07,0.625,58,W,Slight Chance Rain Showers,False,6.0,0.0,KOAJ,0.7486,74.86,waning_gibbous,0.0,0.0,0.0
-2026-11-28 23:05:10+00:00,0.1499999999999999,0.625,58,W,Slight Chance Rain Showers,False,6.0,0.0,KOAJ,0.7486,74.86,waning_gibbous,0.0,0.0,0.0
-2026-11-28 23:10:10+00:00,0.1799999999999999,0.625,58,W,Slight Chance Rain Showers,False,6.0,0.0,KW40,0.7486,74.86,waning_gibbous,0.0,0.0,0.0
-2026-11-28 23:15:10+00:00,0.1899999999999999,0.625,58,W,Slight Chance Rain Showers,False,6.0,0.0,KW40,0.7486,74.86,waning_gibbous,0.0,0.0,0.0
-2026-11-28 23:20:10+00:00,0.31,0.625,58,W,Slight Chance Rain Showers,False,6.0,0.0,KOAJ,0.7486,74.86,waning_gibbous,0.0,0.0,0.0
-2026-11-28 23:25:10+00:00,0.4199999999999999,0.625,58,W,Slight Chance Rain Showers,False,6.0,0.0,KOAJ,0.7486,74.86,waning_gibbous,0.0,0.0,0.0
-2026-11-28 23:30:10+00:00,0.4499999999999999,1.494,55,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7444,74.44,waning_gibbous,0.0,0.0,0.0
-2026-11-28 23:35:10+00:00,0.51,1.494,55,W,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.7444,74.44,waning_gibbous,0.0,0.0,0.0
-2026-11-28 23:40:10+00:00,0.5800000000000001,1.494,55,W,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.7444,74.44,waning_gibbous,0.0,0.0,0.0
-2026-11-28 23:45:10+00:00,0.6100000000000001,1.494,55,W,Slight Chance Rain Showers,False,5.0,0.0,KILM,0.7444,74.44,waning_gibbous,0.0,0.0,0.0
-2026-11-28 23:50:10+00:00,0.6799999999999999,1.494,55,W,Slight Chance Rain Showers,False,5.0,0.0,KILM,0.7444,74.44,waning_gibbous,0.0,0.0,0.0
-2026-11-28 23:55:10+00:00,0.75,1.494,55,W,Slight Chance Rain Showers,False,5.0,0.0,KSSC,0.7444,74.44,waning_gibbous,0.0,0.0,0.0
-2026-11-29 00:00:10+00:00,0.8200000000000001,1.494,55,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7444,74.44,waning_gibbous,0.0,0.0,0.0
-2026-11-29 00:05:10+00:00,0.8600000000000001,1.494,55,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7444,74.44,waning_gibbous,0.0,0.0,0.0
-2026-11-29 00:10:10+00:00,0.92,1.494,55,W,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.7444,74.44,waning_gibbous,0.0,0.0,0.0
-2026-11-29 00:15:10+00:00,0.97,1.494,55,W,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.7444,74.44,waning_gibbous,0.0,0.0,0.0
-2026-11-29 00:20:10+00:00,1.03,1.494,55,W,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.7444,74.44,waning_gibbous,0.0,0.0,0.0
-2026-11-29 00:25:10+00:00,1.1,1.494,55,W,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.7444,74.44,waning_gibbous,0.0,0.0,0.0
-2026-11-29 00:30:10+00:00,1.17,2.472,53,W,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.7402,74.02,waning_gibbous,0.0,0.0,0.0
-2026-11-29 00:35:10+00:00,1.22,2.472,53,W,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.7402,74.02,waning_gibbous,0.0,0.0,0.0
-2026-11-29 00:40:10+00:00,1.29,2.472,53,W,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.7402,74.02,waning_gibbous,0.0,0.0,0.0
-2026-11-29 00:45:10+00:00,1.35,2.472,53,W,Slight Chance Rain Showers,False,5.0,0.0,KILM,0.7402,74.02,waning_gibbous,0.0,0.0,0.0
-2026-11-29 00:50:10+00:00,1.42,2.472,53,W,Slight Chance Rain Showers,False,5.0,0.0,KILM,0.7402,74.02,waning_gibbous,0.0,0.0,0.0
-2026-11-29 00:55:10+00:00,1.46,2.472,53,W,Slight Chance Rain Showers,False,5.0,0.0,KSSC,0.7402,74.02,waning_gibbous,0.0,0.0,0.0
-2026-11-29 01:00:10+00:00,1.52,2.472,53,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7402,74.02,waning_gibbous,0.0,0.0,0.0
-2026-11-29 01:05:10+00:00,1.56,2.472,53,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7402,74.02,waning_gibbous,0.0,0.0,0.0
-2026-11-29 01:10:10+00:00,1.63,2.472,53,W,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.7402,74.02,waning_gibbous,0.0,0.0,0.0
-2026-11-29 01:15:10+00:00,1.67,2.472,53,W,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.7402,74.02,waning_gibbous,0.0,0.0,0.0
-2026-11-29 01:20:10+00:00,1.72,2.472,53,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7402,74.02,waning_gibbous,0.0,0.0,0.0
-2026-11-29 01:25:10+00:00,1.76,2.472,53,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7402,74.02,waning_gibbous,0.0,0.0,0.0
-2026-11-29 01:30:10+00:00,1.83,3.334,52,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7359,73.59,waning_gibbous,0.0,0.0,0.0
-2026-11-29 01:35:10+00:00,1.91,3.334,52,W,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.7359,73.59,waning_gibbous,0.0,0.0,0.0
-2026-11-29 01:40:10+00:00,1.93,3.334,52,W,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.7359,73.59,waning_gibbous,0.0,0.0,0.0
-2026-11-29 01:45:10+00:00,1.98,3.334,52,W,Slight Chance Rain Showers,False,5.0,0.0,KILM,0.7359,73.59,waning_gibbous,0.0,0.0,0.0
-2026-11-29 01:50:10+00:00,2.04,3.334,52,W,Slight Chance Rain Showers,False,5.0,0.0,KILM,0.7359,73.59,waning_gibbous,0.0,0.0,0.0
-2026-11-29 01:55:10+00:00,2.09,3.334,52,W,Slight Chance Rain Showers,False,5.0,0.0,KSSC,0.7359,73.59,waning_gibbous,0.0,0.0,0.0
-2026-11-29 02:00:10+00:00,2.13,3.334,52,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7359,73.59,waning_gibbous,0.0,0.0,0.0
-2026-11-29 02:05:10+00:00,2.18,3.334,52,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7359,73.59,waning_gibbous,0.0,0.0,0.0
-2026-11-29 02:10:10+00:00,2.24,3.334,52,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7359,73.59,waning_gibbous,0.0,0.0,0.0
-2026-11-29 02:15:10+00:00,2.31,3.334,52,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7359,73.59,waning_gibbous,0.0,0.0,0.0
-2026-11-29 02:20:10+00:00,2.37,3.334,52,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7359,73.59,waning_gibbous,0.0,0.0,0.0
-2026-11-29 02:25:10+00:00,2.41,3.334,52,W,Slight Chance Rain Showers,False,5.0,0.0,KFBG,0.7359,73.59,waning_gibbous,0.0,0.0,0.0
-2026-11-29 02:30:10+00:00,2.48,3.862,51,W,Slight Chance Rain Showers,False,5.0,0.0,KFBG,0.7317,73.17,waning_gibbous,0.0,0.0,0.0
-2026-11-29 02:35:10+00:00,2.53,3.862,51,W,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.7317,73.17,waning_gibbous,0.0,0.0,0.0
-2026-11-29 02:40:10+00:00,2.59,3.862,51,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7317,73.17,waning_gibbous,0.0,0.0,0.0
-2026-11-29 02:45:10+00:00,2.64,3.862,51,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7317,73.17,waning_gibbous,0.0,0.0,0.0
-2026-11-29 02:50:10+00:00,2.7,3.862,51,W,Slight Chance Rain Showers,False,5.0,0.0,KILM,0.7317,73.17,waning_gibbous,0.0,0.0,0.0
-2026-11-29 02:55:10+00:00,2.75,3.862,51,W,Slight Chance Rain Showers,False,5.0,0.0,KSSC,0.7317,73.17,waning_gibbous,0.0,0.0,0.0
-2026-11-29 03:00:10+00:00,2.79,3.862,51,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7317,73.17,waning_gibbous,0.0,0.0,0.0
-2026-11-29 03:05:10+00:00,2.85,3.862,51,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7317,73.17,waning_gibbous,0.0,0.0,0.0
-2026-11-29 03:10:10+00:00,2.92,3.862,51,W,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.7317,73.17,waning_gibbous,0.0,0.0,0.0
-2026-11-29 03:15:10+00:00,2.94,3.862,51,W,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.7317,73.17,waning_gibbous,0.0,0.0,0.0
-2026-11-29 03:20:10+00:00,2.96,3.862,51,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7317,73.17,waning_gibbous,0.0,0.0,0.0
-2026-11-29 03:25:10+00:00,3.01,3.862,51,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7317,73.17,waning_gibbous,0.0,0.0,0.0
-2026-11-29 03:30:10+00:00,3.05,3.871,50,W,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.7274,72.74,waning_gibbous,0.0,0.0,0.0
-2026-11-29 03:40:10+00:00,3.12,3.871,50,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7274,72.74,waning_gibbous,0.0,0.0,0.0
-2026-11-29 03:45:10+00:00,3.16,3.871,50,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7274,72.74,waning_gibbous,0.0,0.0,0.0
-2026-11-29 03:50:10+00:00,3.19,3.871,50,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7274,72.74,waning_gibbous,0.0,0.0,0.0
-2026-11-29 03:55:10+00:00,3.21,3.871,50,W,Slight Chance Rain Showers,False,5.0,0.0,KSSC,0.7274,72.74,waning_gibbous,0.0,0.0,0.0
-2026-11-29 04:00:10+00:00,3.22,3.871,50,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7274,72.74,waning_gibbous,0.0,0.0,0.0
-2026-11-29 04:05:10+00:00,3.24,3.871,50,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7274,72.74,waning_gibbous,0.0,0.0,0.0
-2026-11-29 04:10:10+00:00,3.28,3.871,50,W,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.7274,72.74,waning_gibbous,0.0,0.0,0.0
-2026-11-29 04:15:10+00:00,3.29,3.871,50,W,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.7274,72.74,waning_gibbous,0.0,0.0,0.0
-2026-11-29 04:20:10+00:00,3.28,3.871,50,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7274,72.74,waning_gibbous,0.0,0.0,0.0
-2026-11-29 04:25:10+00:00,3.26,3.871,50,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7274,72.74,waning_gibbous,0.0,0.0,0.0
-2026-11-29 04:30:10+00:00,3.27,3.322,50,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7231,72.31,waning_gibbous,0.0,0.0,0.0
-2026-11-29 04:35:10+00:00,3.27,3.322,50,W,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.7231,72.31,waning_gibbous,0.0,0.0,0.0
-2026-11-29 04:40:10+00:00,3.26,3.322,50,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7231,72.31,waning_gibbous,0.0,0.0,0.0
-2026-11-29 04:45:10+00:00,3.25,3.322,50,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7231,72.31,waning_gibbous,0.0,0.0,0.0
-2026-11-29 04:50:10+00:00,3.22,3.322,50,W,Slight Chance Rain Showers,False,5.0,0.0,KILM,0.7231,72.31,waning_gibbous,0.0,0.0,0.0
-2026-11-29 04:55:10+00:00,3.21,3.322,50,W,Slight Chance Rain Showers,False,5.0,0.0,KSSC,0.7231,72.31,waning_gibbous,0.0,0.0,0.0
 2026-11-29 05:00:10+00:00,3.21,3.322,50,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7231,72.31,waning_gibbous,0.0,0.0,0.0
 2026-11-29 05:05:10+00:00,3.19,3.322,50,W,Slight Chance Rain Showers,False,5.0,0.0,KOAJ,0.7231,72.31,waning_gibbous,0.0,0.0,0.0
 2026-11-29 05:10:10+00:00,3.15,3.322,50,W,Slight Chance Rain Showers,False,5.0,0.0,KW40,0.7231,72.31,waning_gibbous,0.0,0.0,0.0
@@ -7252,7 +6971,7 @@ t,measured_gauge_height_ft,tide_ft,temperature_f,wind_direction,short_forecast,i
 2026-12-25 16:15:00+00:00,2.37,2.506,53,W,Chance Rain Showers,True,13.0,0.0,KILM,0.9606,96.06,waning_gibbous,1.9488188976377947,10.948818897637793,10.948818897637793
 2026-12-25 16:20:00+00:00,2.3,2.506,53,W,Chance Rain Showers,True,13.0,0.0,KILM,0.9606,96.06,waning_gibbous,1.2204724409448813,10.948818897637793,10.948818897637793
 2026-12-25 16:25:00+00:00,2.2,2.506,53,W,Chance Rain Showers,True,13.0,0.0,KILM,0.9606,96.06,waning_gibbous,1.2204724409448813,10.948818897637793,10.948818897637793
-2026-12-25 16:30:00+00:00,2.1,2.506,53,W,Chance Rain Showers,True,13.0,0.0,KSUT,0.9606,96.06,waning_gibbous,1.2204724409448813,10.948818897637793,10.948818897637793
+2026-12-25 16:30:00+00:00,2.1,2.506,53,W,Chance Rain Showers,True,13.0,0.0,KILM,0.9606,96.06,waning_gibbous,1.2204724409448813,10.948818897637793,10.948818897637793
 2026-12-25 16:35:00+00:00,2.02,1.216,54,W,Chance Rain Showers,True,13.0,0.0,KSUT,0.9586,95.86,waning_gibbous,1.2204724409448813,10.948818897637793,10.948818897637793
 2026-12-25 16:40:00+00:00,1.95,1.216,54,W,Chance Rain Showers,True,13.0,0.0,KILM,0.9586,95.86,waning_gibbous,1.2204724409448813,10.948818897637793,10.948818897637793
 2026-12-25 16:45:00+00:00,1.85,1.216,54,W,Chance Rain Showers,True,13.0,0.0,KCHS,0.9586,95.86,waning_gibbous,1.2204724409448813,10.948818897637793,10.948818897637793
@@ -7295,7 +7014,7 @@ t,measured_gauge_height_ft,tide_ft,temperature_f,wind_direction,short_forecast,i
 2026-12-25 19:50:00+00:00,0.28,-0.558,53,W,Chance Rain Showers,True,12.0,0.0,KFBG,0.9524,95.24,waning_gibbous,1.1102362204724403,10.948818897637793,10.948818897637793
 2026-12-25 19:55:00+00:00,0.28,-0.558,53,W,Chance Rain Showers,True,12.0,0.0,KSUT,0.9524,95.24,waning_gibbous,1.1102362204724403,10.948818897637793,10.948818897637793
 2026-12-25 20:00:00+00:00,0.28,-0.558,53,W,Chance Rain Showers,True,12.0,0.0,KCHS,0.9524,95.24,waning_gibbous,1.1102362204724403,10.948818897637793,10.948818897637793
-2026-12-25 20:05:00+00:00,0.27,-0.558,53,W,Chance Rain Showers,True,12.0,0.0,KCHS,0.9524,95.24,waning_gibbous,1.1102362204724403,10.948818897637793,10.948818897637793
+2026-12-25 20:05:00+00:00,0.27,-0.558,53,W,Chance Rain Showers,True,12.0,0.0,KILM,0.9524,95.24,waning_gibbous,1.1102362204724403,10.948818897637793,10.948818897637793
 2026-12-25 20:10:00+00:00,0.27,-0.558,53,W,Chance Rain Showers,True,12.0,0.0,KCHS,0.9524,95.24,waning_gibbous,1.1102362204724403,10.948818897637793,10.948818897637793
 2026-12-25 20:15:00+00:00,0.2299999999999999,-0.558,53,W,Chance Rain Showers,True,12.0,0.0,KSUT,0.9524,95.24,waning_gibbous,1.1102362204724403,10.948818897637793,10.948818897637793
 2026-12-25 20:20:00+00:00,0.2299999999999999,-0.558,53,W,Chance Rain Showers,True,12.0,0.0,KSUT,0.9524,95.24,waning_gibbous,1.1102362204724403,10.948818897637793,10.948818897637793
@@ -7304,7 +7023,7 @@ t,measured_gauge_height_ft,tide_ft,temperature_f,wind_direction,short_forecast,i
 2026-12-25 20:35:00+00:00,0.26,0.133,52,W,Chance Rain Showers,True,12.0,0.0,KSUT,0.9502,95.02,waning_gibbous,1.1102362204724403,10.948818897637793,10.948818897637793
 2026-12-25 20:40:00+00:00,0.27,0.133,52,W,Chance Rain Showers,True,12.0,0.0,KCHS,0.9502,95.02,waning_gibbous,1.1102362204724403,10.948818897637793,10.948818897637793
 2026-12-25 20:45:00+00:00,0.27,0.133,52,W,Chance Rain Showers,True,12.0,0.0,KCHS,0.9502,95.02,waning_gibbous,1.1102362204724403,10.948818897637793,10.948818897637793
-2026-12-25 20:50:00+00:00,0.27,0.133,52,W,Chance Rain Showers,True,12.0,0.0,KCRE,0.9502,95.02,waning_gibbous,1.1102362204724403,10.948818897637793,10.948818897637793
+2026-12-25 20:50:00+00:00,0.27,0.133,52,W,Chance Rain Showers,True,12.0,0.0,KILM,0.9502,95.02,waning_gibbous,1.1102362204724403,10.948818897637793,10.948818897637793
 2026-12-25 20:55:00+00:00,0.27,0.133,52,W,Chance Rain Showers,True,12.0,0.0,KSUT,0.9502,95.02,waning_gibbous,1.1102362204724403,10.948818897637793,10.948818897637793
 2026-12-25 21:00:00+00:00,0.27,0.133,52,W,Chance Rain Showers,True,12.0,0.0,KCHS,0.9502,95.02,waning_gibbous,1.1102362204724403,10.948818897637793,10.948818897637793
 2026-12-25 21:05:00+00:00,0.27,0.133,52,W,Chance Rain Showers,True,12.0,0.0,KCHS,0.9502,95.02,waning_gibbous,1.070866141732283,10.948818897637793,10.948818897637793
@@ -7467,8 +7186,8 @@ t,measured_gauge_height_ft,tide_ft,temperature_f,wind_direction,short_forecast,i
 2026-12-26 10:10:00+00:00,0.1899999999999999,1.315,33,NW,Mostly Clear,False,6.0,0.0,KCPC,0.918,91.8,waning_gibbous,0.0,10.570866141732282,10.948818897637793
 2026-12-26 10:15:00+00:00,0.2099999999999999,1.315,33,NW,Mostly Clear,False,6.0,0.0,KCPC,0.918,91.8,waning_gibbous,0.0,10.570866141732282,10.948818897637793
 2026-12-26 10:20:00+00:00,0.25,1.315,33,NW,Mostly Clear,False,6.0,0.0,KCPC,0.918,91.8,waning_gibbous,0.0,10.559055118110233,10.948818897637793
-2026-12-26 10:25:00+00:00,0.31,1.315,33,NW,Mostly Clear,False,6.0,0.0,KCPC,0.918,91.8,waning_gibbous,0.0,10.559055118110233,10.948818897637793
-2026-12-26 10:30:00+00:00,0.4099999999999999,1.315,33,NW,Mostly Clear,False,6.0,0.0,KCPC,0.918,91.8,waning_gibbous,0.0,10.559055118110233,10.948818897637793
+2026-12-26 10:25:00+00:00,0.31,1.315,33,NW,Mostly Clear,False,6.0,0.0,KILM,0.918,91.8,waning_gibbous,0.0,10.559055118110233,10.948818897637793
+2026-12-26 10:30:00+00:00,0.4099999999999999,1.315,33,NW,Mostly Clear,False,6.0,0.0,KILM,0.918,91.8,waning_gibbous,0.0,10.559055118110233,10.948818897637793
 2026-12-26 10:35:00+00:00,0.5,2.773,33,NW,Sunny,True,6.0,0.0,KCPC,0.9152,91.52,waning_gibbous,0.0,10.559055118110233,10.948818897637793
 2026-12-26 10:40:00+00:00,0.5900000000000001,2.773,33,NW,Sunny,True,6.0,0.0,KCPC,0.9152,91.52,waning_gibbous,0.0,10.559055118110233,10.948818897637793
 2026-12-26 10:45:00+00:00,0.6799999999999999,2.773,33,NW,Sunny,True,6.0,0.0,KCHS,0.9152,91.52,waning_gibbous,0.0,10.539370078740156,10.948818897637793
@@ -7519,11 +7238,11 @@ t,measured_gauge_height_ft,tide_ft,temperature_f,wind_direction,short_forecast,i
 2026-12-26 14:30:00+00:00,4.58,4.975,41,NW,Sunny,True,6.0,0.0,KCRE,0.9066,90.66,waning_gibbous,0.0,10.539370078740156,10.948818897637793
 2026-12-26 14:35:00+00:00,4.609999999999999,4.491,44,NW,Sunny,True,6.0,0.0,KCRE,0.9037,90.37,waning_gibbous,0.0,10.539370078740156,10.948818897637793
 2026-12-26 14:40:00+00:00,4.63,4.491,44,NW,Sunny,True,6.0,0.0,KCRE,0.9037,90.37,waning_gibbous,0.0,10.539370078740156,10.948818897637793
-2026-12-26 14:45:00+00:00,4.65,4.491,44,NW,Sunny,True,6.0,0.0,KCRE,0.9037,90.37,waning_gibbous,0.0,10.539370078740156,10.948818897637793
+2026-12-26 14:45:00+00:00,4.65,4.491,44,NW,Sunny,True,6.0,0.0,KILM,0.9037,90.37,waning_gibbous,0.0,10.539370078740156,10.948818897637793
 2026-12-26 14:50:00+00:00,4.65,4.491,44,NW,Sunny,True,6.0,0.0,KCRE,0.9037,90.37,waning_gibbous,0.0,10.539370078740156,10.948818897637793
 2026-12-26 14:55:00+00:00,4.65,4.491,44,NW,Sunny,True,6.0,0.0,KSSC,0.9037,90.37,waning_gibbous,0.0,10.539370078740156,10.948818897637793
 2026-12-26 15:00:00+00:00,4.640000000000001,4.491,44,NW,Sunny,True,6.0,0.0,KCRE,0.9037,90.37,waning_gibbous,0.0,10.539370078740156,10.948818897637793
-2026-12-26 15:05:00+00:00,4.6,4.491,44,NW,Sunny,True,6.0,0.0,KCRE,0.9037,90.37,waning_gibbous,0.0,10.539370078740156,10.948818897637793
+2026-12-26 15:05:00+00:00,4.6,4.491,44,NW,Sunny,True,6.0,0.0,KILM,0.9037,90.37,waning_gibbous,0.0,10.539370078740156,10.948818897637793
 2026-12-26 15:10:00+00:00,4.57,4.491,44,NW,Sunny,True,6.0,0.0,KCHS,0.9037,90.37,waning_gibbous,0.0,10.539370078740156,10.948818897637793
 2026-12-26 15:15:00+00:00,4.52,4.491,44,NW,Sunny,True,6.0,0.0,KCHS,0.9037,90.37,waning_gibbous,0.0,10.539370078740156,10.948818897637793
 2026-12-26 15:20:00+00:00,4.48,4.491,44,NW,Sunny,True,6.0,0.0,KCHS,0.9037,90.37,waning_gibbous,0.0,10.519685039370076,10.948818897637793
@@ -7556,18 +7275,18 @@ t,measured_gauge_height_ft,tide_ft,temperature_f,wind_direction,short_forecast,i
 2026-12-26 17:35:00+00:00,2.28,0.977,54,W,Sunny,True,7.0,0.0,KCPC,0.8947,89.47,waning_gibbous,0.0,10.499999999999998,10.948818897637793
 2026-12-26 17:40:00+00:00,2.21,0.977,54,W,Sunny,True,7.0,0.0,KCHS,0.8947,89.47,waning_gibbous,0.0,10.499999999999998,10.948818897637793
 2026-12-26 17:45:00+00:00,2.14,0.977,54,W,Sunny,True,7.0,0.0,KCHS,0.8947,89.47,waning_gibbous,0.0,10.499999999999998,10.948818897637793
-2026-12-26 17:50:00+00:00,2.04,0.977,54,W,Sunny,True,7.0,0.0,KCRE,0.8947,89.47,waning_gibbous,0.0,10.499999999999998,10.948818897637793
+2026-12-26 17:50:00+00:00,2.04,0.977,54,W,Sunny,True,7.0,0.0,KILM,0.8947,89.47,waning_gibbous,0.0,10.499999999999998,10.948818897637793
 2026-12-26 17:55:00+00:00,1.95,0.977,54,W,Sunny,True,7.0,0.0,KSSC,0.8947,89.47,waning_gibbous,0.0,10.499999999999998,10.948818897637793
 2026-12-26 18:00:00+00:00,1.88,0.977,54,W,Sunny,True,7.0,0.0,KCHS,0.8947,89.47,waning_gibbous,0.0,10.499999999999998,10.948818897637793
 2026-12-26 18:05:00+00:00,1.81,0.977,54,W,Sunny,True,7.0,0.0,KCHS,0.8947,89.47,waning_gibbous,0.0,10.499999999999998,10.948818897637793
 2026-12-26 18:10:00+00:00,1.72,0.977,54,W,Sunny,True,7.0,0.0,KCHS,0.8947,89.47,waning_gibbous,0.0,10.499999999999998,10.948818897637793
 2026-12-26 18:15:00+00:00,1.65,0.977,54,W,Sunny,True,7.0,0.0,KCHS,0.8947,89.47,waning_gibbous,0.0,10.499999999999998,10.948818897637793
 2026-12-26 18:20:00+00:00,1.56,0.977,54,W,Sunny,True,7.0,0.0,KCHS,0.8947,89.47,waning_gibbous,0.0,10.499999999999998,10.948818897637793
-2026-12-26 18:25:00+00:00,1.45,0.977,54,W,Sunny,True,7.0,0.0,KCHS,0.8947,89.47,waning_gibbous,0.0,10.499999999999998,10.948818897637793
-2026-12-26 18:30:00+00:00,1.4,0.977,54,W,Sunny,True,7.0,0.0,KCHS,0.8947,89.47,waning_gibbous,0.0,10.499999999999998,10.948818897637793
+2026-12-26 18:25:00+00:00,1.45,0.977,54,W,Sunny,True,7.0,0.0,KILM,0.8947,89.47,waning_gibbous,0.0,10.499999999999998,10.948818897637793
+2026-12-26 18:30:00+00:00,1.4,0.977,54,W,Sunny,True,7.0,0.0,KILM,0.8947,89.47,waning_gibbous,0.0,10.499999999999998,10.948818897637793
 2026-12-26 18:35:00+00:00,1.29,-0.054,54,W,Sunny,True,7.0,0.0,KCHS,0.8916,89.16,waning_gibbous,0.0,10.499999999999998,10.948818897637793
-2026-12-26 18:40:00+00:00,1.2,-0.054,54,W,Sunny,True,7.0,0.0,KCHS,0.8916,89.16,waning_gibbous,0.0,10.499999999999998,10.948818897637793
-2026-12-26 18:45:00+00:00,1.15,-0.054,54,W,Sunny,True,7.0,0.0,KCHS,0.8916,89.16,waning_gibbous,0.0,10.499999999999998,10.948818897637793
+2026-12-26 18:40:00+00:00,1.2,-0.054,54,W,Sunny,True,7.0,0.0,KILM,0.8916,89.16,waning_gibbous,0.0,10.499999999999998,10.948818897637793
+2026-12-26 18:45:00+00:00,1.15,-0.054,54,W,Sunny,True,7.0,0.0,KILM,0.8916,89.16,waning_gibbous,0.0,10.499999999999998,10.948818897637793
 2026-12-26 18:50:00+00:00,1.03,-0.054,54,W,Sunny,True,7.0,0.0,KCHS,0.8916,89.16,waning_gibbous,0.0,10.499999999999998,10.948818897637793
 2026-12-26 18:55:00+00:00,0.93,-0.054,54,W,Sunny,True,7.0,0.0,KSSC,0.8916,89.16,waning_gibbous,0.0,10.499999999999998,10.948818897637793
 2026-12-26 19:00:00+00:00,0.8799999999999999,-0.054,54,W,Sunny,True,7.0,0.0,KCHS,0.8916,89.16,waning_gibbous,0.0,10.499999999999998,10.948818897637793
@@ -7625,8 +7344,8 @@ t,measured_gauge_height_ft,tide_ft,temperature_f,wind_direction,short_forecast,i
 2026-12-26 23:20:00+00:00,0.69,1.439,49,W,Mostly Clear,False,5.0,0.0,KCHS,0.879,87.9,waning_gibbous,0.0,9.381889763779526,10.948818897637793
 2026-12-26 23:25:00+00:00,0.75,1.439,49,W,Mostly Clear,False,5.0,0.0,KCHS,0.879,87.9,waning_gibbous,0.0,9.381889763779526,10.948818897637793
 2026-12-26 23:30:00+00:00,0.81,1.439,49,W,Mostly Clear,False,5.0,0.0,KCHS,0.879,87.9,waning_gibbous,0.0,9.381889763779526,10.948818897637793
-2026-12-26 23:35:00+00:00,0.8999999999999999,2.59,47,W,Mostly Clear,False,3.0,0.0,KCHS,0.8757,87.57,waning_gibbous,0.0,9.381889763779526,10.948818897637793
-2026-12-26 23:40:00+00:00,0.97,2.59,47,W,Mostly Clear,False,3.0,0.0,KCHS,0.8757,87.57,waning_gibbous,0.0,9.381889763779526,10.948818897637793
+2026-12-26 23:35:00+00:00,0.8999999999999999,2.59,47,W,Mostly Clear,False,3.0,0.0,KILM,0.8757,87.57,waning_gibbous,0.0,9.381889763779526,10.948818897637793
+2026-12-26 23:40:00+00:00,0.97,2.59,47,W,Mostly Clear,False,3.0,0.0,KILM,0.8757,87.57,waning_gibbous,0.0,9.381889763779526,10.948818897637793
 2026-12-26 23:45:00+00:00,1.04,2.59,47,W,Mostly Clear,False,3.0,0.0,KCHS,0.8757,87.57,waning_gibbous,0.0,9.381889763779526,10.948818897637793
 2026-12-26 23:50:00+00:00,1.12,2.59,47,W,Mostly Clear,False,3.0,0.0,KCHS,0.8757,87.57,waning_gibbous,0.0,9.381889763779526,10.948818897637793
 2026-12-26 23:55:00+00:00,1.2,2.59,47,W,Mostly Clear,False,3.0,0.0,KSSC,0.8757,87.57,waning_gibbous,0.0,9.283464566929132,10.948818897637793
@@ -7715,8 +7434,8 @@ t,measured_gauge_height_ft,tide_ft,temperature_f,wind_direction,short_forecast,i
 2026-12-27 06:50:00+00:00,0.92,-0.199,42,NW,Partly Cloudy,False,3.0,0.0,KCRE,0.8521,85.21,waning_gibbous,0.0,7.771653543307085,10.948818897637793
 2026-12-27 06:55:00+00:00,0.8500000000000001,-0.199,42,NW,Partly Cloudy,False,3.0,0.0,KCPC,0.8521,85.21,waning_gibbous,0.0,7.771653543307085,10.948818897637793
 2026-12-27 07:00:00+00:00,0.77,-0.199,42,NW,Partly Cloudy,False,3.0,0.0,KCHS,0.8521,85.21,waning_gibbous,0.0,7.771653543307085,10.948818897637793
-2026-12-27 07:05:00+00:00,0.69,-0.199,42,NW,Partly Cloudy,False,3.0,0.0,KCHS,0.8521,85.21,waning_gibbous,0.0,7.771653543307085,10.948818897637793
-2026-12-27 07:10:00+00:00,0.6200000000000001,-0.199,42,NW,Partly Cloudy,False,3.0,0.0,KCHS,0.8521,85.21,waning_gibbous,0.0,7.720472440944881,10.948818897637793
+2026-12-27 07:05:00+00:00,0.69,-0.199,42,NW,Partly Cloudy,False,3.0,0.0,KILM,0.8521,85.21,waning_gibbous,0.0,7.771653543307085,10.948818897637793
+2026-12-27 07:10:00+00:00,0.6200000000000001,-0.199,42,NW,Partly Cloudy,False,3.0,0.0,KILM,0.8521,85.21,waning_gibbous,0.0,7.720472440944881,10.948818897637793
 2026-12-27 07:15:00+00:00,0.54,-0.199,42,NW,Partly Cloudy,False,3.0,0.0,KCHS,0.8521,85.21,waning_gibbous,0.0,7.720472440944881,10.948818897637793
 2026-12-27 07:20:00+00:00,0.48,-0.199,42,NW,Partly Cloudy,False,3.0,0.0,KCHS,0.8521,85.21,waning_gibbous,0.0,7.720472440944881,10.948818897637793
 2026-12-27 07:25:00+00:00,0.3999999999999999,-0.199,42,NW,Partly Cloudy,False,3.0,0.0,KCHS,0.8521,85.21,waning_gibbous,0.0,7.720472440944881,10.948818897637793
@@ -7730,11 +7449,11 @@ t,measured_gauge_height_ft,tide_ft,temperature_f,wind_direction,short_forecast,i
 2026-12-27 08:05:00+00:00,0.1200000000000001,-0.701,41,NW,Partly Cloudy,False,3.0,0.0,KCHS,0.8486,84.86,waning_gibbous,0.0,6.586614173228345,10.948818897637793
 2026-12-27 08:10:00+00:00,0.1100000000000001,-0.701,41,NW,Partly Cloudy,False,3.0,0.0,KCHS,0.8486,84.86,waning_gibbous,0.0,6.586614173228345,10.948818897637793
 2026-12-27 08:15:00+00:00,0.1100000000000001,-0.701,41,NW,Partly Cloudy,False,3.0,0.0,KCHS,0.8486,84.86,waning_gibbous,0.0,6.586614173228345,10.948818897637793
-2026-12-27 08:20:00+00:00,0.1,-0.701,41,NW,Partly Cloudy,False,3.0,0.0,KCHS,0.8486,84.86,waning_gibbous,0.0,6.586614173228345,10.948818897637793
-2026-12-27 08:25:00+00:00,0.1,-0.701,41,NW,Partly Cloudy,False,3.0,0.0,KCHS,0.8486,84.86,waning_gibbous,0.0,6.586614173228345,10.948818897637793
-2026-12-27 08:30:00+00:00,0.1,-0.701,41,NW,Partly Cloudy,False,3.0,0.0,KCHS,0.8486,84.86,waning_gibbous,0.0,6.586614173228345,10.948818897637793
+2026-12-27 08:20:00+00:00,0.1,-0.701,41,NW,Partly Cloudy,False,3.0,0.0,KILM,0.8486,84.86,waning_gibbous,0.0,6.586614173228345,10.948818897637793
+2026-12-27 08:25:00+00:00,0.1,-0.701,41,NW,Partly Cloudy,False,3.0,0.0,KILM,0.8486,84.86,waning_gibbous,0.0,6.586614173228345,10.948818897637793
+2026-12-27 08:30:00+00:00,0.1,-0.701,41,NW,Partly Cloudy,False,3.0,0.0,KILM,0.8486,84.86,waning_gibbous,0.0,6.586614173228345,10.948818897637793
 2026-12-27 08:35:00+00:00,0.1,-0.563,40,NW,Partly Cloudy,False,5.0,0.0,KCHS,0.8451,84.51,waning_gibbous,0.0,6.586614173228345,10.948818897637793
-2026-12-27 08:40:00+00:00,0.09,-0.563,40,NW,Partly Cloudy,False,5.0,0.0,KCHS,0.8451,84.51,waning_gibbous,0.0,6.586614173228345,10.948818897637793
+2026-12-27 08:40:00+00:00,0.09,-0.563,40,NW,Partly Cloudy,False,5.0,0.0,KILM,0.8451,84.51,waning_gibbous,0.0,6.586614173228345,10.948818897637793
 2026-12-27 08:45:00+00:00,0.09,-0.563,40,NW,Partly Cloudy,False,5.0,0.0,KCHS,0.8451,84.51,waning_gibbous,0.0,6.586614173228345,10.948818897637793
 2026-12-27 08:50:00+00:00,0.09,-0.563,40,NW,Partly Cloudy,False,5.0,0.0,KCHS,0.8451,84.51,waning_gibbous,0.0,6.586614173228345,10.948818897637793
 2026-12-27 08:55:00+00:00,0.08,-0.563,40,NW,Partly Cloudy,False,5.0,0.0,KCPC,0.8451,84.51,waning_gibbous,0.0,6.586614173228345,10.948818897637793
@@ -7843,53 +7562,92 @@ t,measured_gauge_height_ft,tide_ft,temperature_f,wind_direction,short_forecast,i
 2026-12-27 17:30:00+00:00,3.19,3.17,52,NW,Slight Chance Rain Showers,True,8.0,0.0,KCRE,0.8158,81.58,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
 2026-12-27 17:35:00+00:00,3.12,1.943,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.812,81.2,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
 2026-12-27 17:40:00+00:00,3.05,1.943,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.812,81.2,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
-2026-12-27 17:45:00+00:00,2.97,1.943,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.812,81.2,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
-2026-12-27 17:50:00+00:00,2.87,1.943,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.812,81.2,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
+2026-12-27 17:45:00+00:00,2.97,1.943,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.812,81.2,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
+2026-12-27 17:50:00+00:00,2.87,1.943,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.812,81.2,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
 2026-12-27 17:55:00+00:00,2.81,1.943,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.812,81.2,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
 2026-12-27 18:00:00+00:00,2.78,1.943,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.812,81.2,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
 2026-12-27 18:05:00+00:00,2.72,1.943,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.812,81.2,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
 2026-12-27 18:10:00+00:00,2.65,1.943,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.812,81.2,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
 2026-12-27 18:15:00+00:00,2.58,1.943,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.812,81.2,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
 2026-12-27 18:20:00+00:00,2.5,1.943,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.812,81.2,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
-2026-12-27 18:25:00+00:00,2.43,1.943,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.812,81.2,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
-2026-12-27 18:30:00+00:00,2.37,1.943,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.812,81.2,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
+2026-12-27 18:25:00+00:00,2.43,1.943,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.812,81.2,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
+2026-12-27 18:30:00+00:00,2.37,1.943,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.812,81.2,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
 2026-12-27 18:35:00+00:00,2.3,0.763,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8083,80.83,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
 2026-12-27 18:40:00+00:00,2.22,0.763,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8083,80.83,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
-2026-12-27 18:45:00+00:00,2.15,0.763,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8083,80.83,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
-2026-12-27 18:50:00+00:00,2.06,0.763,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8083,80.83,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
+2026-12-27 18:45:00+00:00,2.15,0.763,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.8083,80.83,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
+2026-12-27 18:50:00+00:00,2.06,0.763,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.8083,80.83,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
 2026-12-27 18:55:00+00:00,2.0,0.763,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8083,80.83,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
-2026-12-27 19:00:00+00:00,1.94,0.763,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8083,80.83,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
-2026-12-27 19:05:00+00:00,1.87,0.763,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8083,80.83,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
-2026-12-27 19:10:00+00:00,1.78,0.763,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8083,80.83,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
-2026-12-27 19:15:00+00:00,1.7,0.763,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8083,80.83,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
-2026-12-27 19:20:00+00:00,1.62,0.763,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8083,80.83,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
-2026-12-27 19:25:00+00:00,1.59,0.763,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8083,80.83,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
-2026-12-27 19:30:00+00:00,1.51,0.763,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8083,80.83,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
+2026-12-27 19:00:00+00:00,1.94,0.763,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.8083,80.83,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
+2026-12-27 19:05:00+00:00,1.87,0.763,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.8083,80.83,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
+2026-12-27 19:10:00+00:00,1.78,0.763,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.8083,80.83,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
+2026-12-27 19:15:00+00:00,1.7,0.763,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.8083,80.83,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
+2026-12-27 19:20:00+00:00,1.62,0.763,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.8083,80.83,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
+2026-12-27 19:25:00+00:00,1.59,0.763,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.8083,80.83,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
+2026-12-27 19:30:00+00:00,1.51,0.763,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.8083,80.83,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
 2026-12-27 19:35:00+00:00,1.42,-0.131,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8044,80.44,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
-2026-12-27 19:40:00+00:00,1.3199999999999998,-0.131,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8044,80.44,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
-2026-12-27 19:45:00+00:00,1.24,-0.131,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8044,80.44,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
-2026-12-27 19:50:00+00:00,1.15,-0.131,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8044,80.44,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
+2026-12-27 19:40:00+00:00,1.3199999999999998,-0.131,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.8044,80.44,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
+2026-12-27 19:45:00+00:00,1.24,-0.131,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.8044,80.44,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
+2026-12-27 19:50:00+00:00,1.15,-0.131,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.8044,80.44,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
 2026-12-27 19:55:00+00:00,1.1,-0.131,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8044,80.44,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
-2026-12-27 20:00:00+00:00,1.01,-0.131,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8044,80.44,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
-2026-12-27 20:05:00+00:00,0.96,-0.131,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8044,80.44,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
-2026-12-27 20:10:00+00:00,0.8500000000000001,-0.131,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8044,80.44,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
+2026-12-27 20:00:00+00:00,1.01,-0.131,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.8044,80.44,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
+2026-12-27 20:05:00+00:00,0.96,-0.131,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.8044,80.44,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
+2026-12-27 20:10:00+00:00,0.8500000000000001,-0.131,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.8044,80.44,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
 2026-12-27 20:15:00+00:00,0.77,-0.131,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8044,80.44,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
 2026-12-27 20:20:00+00:00,0.73,-0.131,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8044,80.44,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
 2026-12-27 20:25:00+00:00,0.6699999999999999,-0.131,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8044,80.44,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
 2026-12-27 20:30:00+00:00,0.5700000000000001,-0.131,55,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8044,80.44,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
 2026-12-27 20:35:00+00:00,0.51,-0.521,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8006,80.06,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
 2026-12-27 20:40:00+00:00,0.4499999999999999,-0.521,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8006,80.06,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
-2026-12-27 20:45:00+00:00,0.3799999999999999,-0.521,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8006,80.06,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
-2026-12-27 20:50:00+00:00,0.33,-0.521,54,NW,Slight Chance Rain Showers,True,8.0,0.0393700787401574,KCPC,0.8006,80.06,waning_gibbous,0.0629921259842518,1.1732283464566922,11.011811023622045
-2026-12-27 20:55:00+00:00,0.26,-0.521,54,NW,Slight Chance Rain Showers,True,8.0,0.0393700787401574,KCPC,0.8006,80.06,waning_gibbous,0.10236220472440921,1.2125984251968496,11.051181102362202
-2026-12-27 21:00:00+00:00,0.2199999999999999,-0.521,54,NW,Slight Chance Rain Showers,True,8.0,0.0393700787401574,KCPC,0.8006,80.06,waning_gibbous,0.14173228346456662,1.251968503937007,11.09055118110236
-2026-12-27 21:05:00+00:00,0.1799999999999999,-0.521,54,NW,Slight Chance Rain Showers,True,8.0,0.0393700787401574,KCPC,0.8006,80.06,waning_gibbous,0.18110236220472403,1.251968503937007,11.129921259842517
-2026-12-27 21:10:00+00:00,0.1499999999999999,-0.521,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8006,80.06,waning_gibbous,0.18110236220472403,1.251968503937007,11.129921259842517
-2026-12-27 21:15:00+00:00,0.1200000000000001,-0.521,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8006,80.06,waning_gibbous,0.18110236220472403,1.251968503937007,11.129921259842517
-2026-12-27 21:20:00+00:00,0.1,-0.521,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8006,80.06,waning_gibbous,0.18110236220472403,1.251968503937007,11.129921259842517
-2026-12-27 21:25:00+00:00,0.1,-0.521,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8006,80.06,waning_gibbous,0.18110236220472403,1.251968503937007,11.129921259842517
-2026-12-27 21:30:00+00:00,0.09,-0.521,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8006,80.06,waning_gibbous,0.18110236220472403,1.251968503937007,11.129921259842517
-2026-12-27 21:35:00+00:00,0.07,-0.286,52,NW,Slight Chance Rain Showers,True,7.0,0.0,KCPC,0.7967,79.67,waning_gibbous,0.18110236220472403,1.251968503937007,11.129921259842517
-2026-12-27 21:40:00+00:00,0.06,-0.286,52,NW,Slight Chance Rain Showers,True,7.0,0.0,KCPC,0.7967,79.67,waning_gibbous,0.18110236220472403,1.251968503937007,11.129921259842517
-2026-12-27 21:45:00+00:00,0.05,-0.286,52,NW,Slight Chance Rain Showers,True,7.0,0.0,KCPC,0.7967,79.67,waning_gibbous,0.18110236220472403,1.1338582677165348,11.129921259842517
-2026-12-27 21:50:00+00:00,0.05,-0.286,52,NW,Slight Chance Rain Showers,True,7.0,0.0,KCPC,0.7967,79.67,waning_gibbous,0.18110236220472403,1.1338582677165348,11.129921259842517
+2026-12-27 20:45:00+00:00,0.3799999999999999,-0.521,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.8006,80.06,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
+2026-12-27 20:50:00+00:00,0.33,-0.521,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.8006,80.06,waning_gibbous,0.0236220472440944,1.1338582677165348,10.972440944881887
+2026-12-27 20:55:00+00:00,0.26,-0.521,54,NW,Slight Chance Rain Showers,True,8.0,0.0393700787401574,KCPC,0.8006,80.06,waning_gibbous,0.0629921259842518,1.1732283464566922,11.011811023622045
+2026-12-27 21:00:00+00:00,0.2199999999999999,-0.521,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.8006,80.06,waning_gibbous,0.0629921259842518,1.1732283464566922,11.011811023622045
+2026-12-27 21:05:00+00:00,0.1799999999999999,-0.521,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.8006,80.06,waning_gibbous,0.0629921259842518,1.1338582677165348,11.011811023622045
+2026-12-27 21:10:00+00:00,0.1499999999999999,-0.521,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KILM,0.8006,80.06,waning_gibbous,0.0629921259842518,1.1338582677165348,11.011811023622045
+2026-12-27 21:15:00+00:00,0.1200000000000001,-0.521,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8006,80.06,waning_gibbous,0.0629921259842518,1.1338582677165348,11.011811023622045
+2026-12-27 21:20:00+00:00,0.1,-0.521,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8006,80.06,waning_gibbous,0.0629921259842518,1.1338582677165348,11.011811023622045
+2026-12-27 21:25:00+00:00,0.1,-0.521,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8006,80.06,waning_gibbous,0.0629921259842518,1.1338582677165348,11.011811023622045
+2026-12-27 21:30:00+00:00,0.09,-0.521,54,NW,Slight Chance Rain Showers,True,8.0,0.0,KCPC,0.8006,80.06,waning_gibbous,0.0629921259842518,1.1338582677165348,11.011811023622045
+2026-12-27 21:35:00+00:00,0.07,-0.286,52,NW,Slight Chance Rain Showers,True,7.0,0.0,KCPC,0.7967,79.67,waning_gibbous,0.0629921259842518,1.1338582677165348,11.011811023622045
+2026-12-27 21:40:00+00:00,0.06,-0.286,52,NW,Slight Chance Rain Showers,True,7.0,0.0,KILM,0.7967,79.67,waning_gibbous,0.0629921259842518,1.1338582677165348,11.011811023622045
+2026-12-27 21:45:00+00:00,0.05,-0.286,52,NW,Slight Chance Rain Showers,True,7.0,0.0,KILM,0.7967,79.67,waning_gibbous,0.0629921259842518,1.0157480314960625,11.011811023622045
+2026-12-27 21:50:00+00:00,0.05,-0.286,52,NW,Slight Chance Rain Showers,True,7.0,0.0,KILM,0.7967,79.67,waning_gibbous,0.0629921259842518,1.0157480314960625,11.011811023622045
+2026-12-27 21:55:00+00:00,0.06,-0.286,52,NW,Slight Chance Rain Showers,True,7.0,0.0,KILM,0.7967,79.67,waning_gibbous,0.0629921259842518,1.0157480314960625,11.011811023622045
+2026-12-27 22:00:00+00:00,0.06,-0.286,52,NW,Slight Chance Rain Showers,True,7.0,0.0,KILM,0.7967,79.67,waning_gibbous,0.0629921259842518,1.0157480314960625,11.011811023622045
+2026-12-27 22:05:00+00:00,0.07,-0.286,52,NW,Slight Chance Rain Showers,True,7.0,0.0,KILM,0.7967,79.67,waning_gibbous,0.0629921259842518,1.0157480314960625,11.011811023622045
+2026-12-27 22:10:00+00:00,0.05,-0.286,52,NW,Slight Chance Rain Showers,True,7.0,0.0,KILM,0.7967,79.67,waning_gibbous,0.0629921259842518,1.0157480314960625,11.011811023622045
+2026-12-27 22:20:00+00:00,1.96,-0.286,52,NW,Slight Chance Rain Showers,True,7.0,0.0,KILM,0.7967,79.67,waning_gibbous,0.0629921259842518,1.0157480314960625,11.011811023622045
+2026-12-27 22:30:00+00:00,0.07,-0.286,52,NW,Slight Chance Rain Showers,True,7.0,0.0,KILM,0.7967,79.67,waning_gibbous,0.0629921259842518,1.0157480314960625,11.011811023622045
+2026-12-27 22:35:00+00:00,0.07,0.492,50,NW,Slight Chance Rain Showers,False,7.0,0.0,KILM,0.7928,79.28,waning_gibbous,0.0629921259842518,1.0157480314960625,11.011811023622045
+2026-12-27 22:45:00+00:00,0.1699999999999999,0.492,50,NW,Slight Chance Rain Showers,False,7.0,0.0,KILM,0.7928,79.28,waning_gibbous,0.0629921259842518,1.0157480314960625,11.011811023622045
+2026-12-27 22:50:00+00:00,0.29,0.492,50,NW,Slight Chance Rain Showers,False,7.0,0.0,KILM,0.7928,79.28,waning_gibbous,0.0629921259842518,1.0157480314960625,11.011811023622045
+2026-12-27 22:55:00+00:00,0.29,0.492,50,NW,Slight Chance Rain Showers,False,7.0,0.0,KILM,0.7928,79.28,waning_gibbous,0.0629921259842518,1.0157480314960625,11.011811023622045
+2026-12-27 23:00:00+00:00,0.3600000000000001,0.492,50,NW,Slight Chance Rain Showers,False,7.0,0.0,KILM,0.7928,79.28,waning_gibbous,0.0629921259842518,1.0157480314960625,11.011811023622045
+2026-12-27 23:05:00+00:00,0.48,0.492,50,NW,Slight Chance Rain Showers,False,7.0,0.0,KILM,0.7928,79.28,waning_gibbous,0.0629921259842518,1.0157480314960625,11.011811023622045
+2026-12-27 23:10:00+00:00,0.56,0.492,50,NW,Slight Chance Rain Showers,False,7.0,0.0,KILM,0.7928,79.28,waning_gibbous,0.0629921259842518,0.9842519685039366,11.011811023622045
+2026-12-27 23:15:00+00:00,0.6100000000000001,0.492,50,NW,Slight Chance Rain Showers,False,7.0,0.0,KILM,0.7928,79.28,waning_gibbous,0.0629921259842518,0.9842519685039366,11.011811023622045
+2026-12-27 23:20:00+00:00,0.6200000000000001,0.492,50,NW,Slight Chance Rain Showers,False,7.0,0.0,KILM,0.7928,79.28,waning_gibbous,0.0629921259842518,0.9842519685039366,11.011811023622045
+2026-12-27 23:25:00+00:00,0.6699999999999999,0.492,50,NW,Slight Chance Rain Showers,False,7.0,0.0,KILM,0.7928,79.28,waning_gibbous,0.0629921259842518,0.9842519685039366,11.011811023622045
+2026-12-27 23:30:00+00:00,0.75,0.492,50,NW,Slight Chance Rain Showers,False,7.0,0.0,KILM,0.7928,79.28,waning_gibbous,0.0629921259842518,0.9842519685039366,11.011811023622045
+2026-12-27 23:35:00+00:00,0.81,1.568,48,NW,Slight Chance Rain Showers,False,6.0,0.0,KILM,0.7889,78.89,waning_gibbous,0.0629921259842518,0.9842519685039366,11.011811023622045
+2026-12-27 23:40:00+00:00,0.92,1.568,48,NW,Slight Chance Rain Showers,False,6.0,0.0,KILM,0.7889,78.89,waning_gibbous,0.0629921259842518,0.9842519685039366,11.011811023622045
+2026-12-27 23:45:00+00:00,1.0,1.568,48,NW,Slight Chance Rain Showers,False,6.0,0.0,KILM,0.7889,78.89,waning_gibbous,0.0629921259842518,0.9842519685039366,11.011811023622045
+2026-12-27 23:55:00+00:00,1.16,1.568,48,NW,Slight Chance Rain Showers,False,6.0,0.0,KILM,0.7889,78.89,waning_gibbous,0.0629921259842518,0.8346456692913382,11.011811023622045
+2026-12-28 00:00:00+00:00,1.24,1.568,48,NW,Slight Chance Rain Showers,False,6.0,0.0,KILM,0.7889,78.89,waning_gibbous,0.0629921259842518,0.8346456692913382,11.011811023622045
+2026-12-28 00:05:00+00:00,1.34,1.568,48,NW,Slight Chance Rain Showers,False,6.0,0.0,KILM,0.7889,78.89,waning_gibbous,0.0629921259842518,0.8346456692913382,11.011811023622045
+2026-12-28 00:10:00+00:00,1.4,1.568,48,NW,Slight Chance Rain Showers,False,6.0,0.0,KILM,0.7889,78.89,waning_gibbous,0.0629921259842518,0.8346456692913382,11.011811023622045
+2026-12-28 00:15:00+00:00,1.47,1.568,48,NW,Slight Chance Rain Showers,False,6.0,0.0,KILM,0.7889,78.89,waning_gibbous,0.0629921259842518,0.8346456692913382,11.011811023622045
+2026-12-28 00:20:00+00:00,1.53,1.568,48,NW,Slight Chance Rain Showers,False,6.0,0.0,KILM,0.7889,78.89,waning_gibbous,0.0629921259842518,0.8346456692913382,11.011811023622045
+2026-12-28 00:30:00+00:00,1.65,1.568,48,NW,Slight Chance Rain Showers,False,6.0,0.0,KILM,0.7889,78.89,waning_gibbous,0.0629921259842518,0.6535433070866139,11.011811023622045
+2026-12-28 00:35:00+00:00,1.67,2.665,46,NW,Slight Chance Rain Showers,False,6.0,0.0,KILM,0.785,78.5,waning_gibbous,0.0629921259842518,0.6535433070866139,11.011811023622045
+2026-12-28 00:40:00+00:00,1.81,2.665,46,NW,Slight Chance Rain Showers,False,6.0,0.0,KILM,0.785,78.5,waning_gibbous,0.0629921259842518,0.6535433070866139,11.011811023622045
+2026-12-28 00:45:00+00:00,1.93,2.665,46,NW,Slight Chance Rain Showers,False,6.0,0.2992125984251969,KILM,0.785,78.5,waning_gibbous,0.3622047244094487,0.9527559055118107,11.31102362204724
+2026-12-28 00:50:00+00:00,2.06,2.665,46,NW,Slight Chance Rain Showers,False,6.0,0.2992125984251969,KILM,0.785,78.5,waning_gibbous,0.6614173228346456,1.2519685039370076,11.610236220472439
+2026-12-28 00:55:00+00:00,2.13,2.665,46,NW,Slight Chance Rain Showers,False,6.0,0.2992125984251969,KILM,0.785,78.5,waning_gibbous,0.9606299212598424,1.4999999999999996,11.909448818897635
+2026-12-28 01:00:00+00:00,2.17,2.665,46,NW,Slight Chance Rain Showers,False,6.0,0.2992125984251969,KILM,0.785,78.5,waning_gibbous,1.2598425196850394,1.7992125984251965,12.208661417322832
+2026-12-28 01:05:00+00:00,2.31,2.665,46,NW,Slight Chance Rain Showers,False,6.0,0.2992125984251969,KILM,0.785,78.5,waning_gibbous,1.5590551181102361,2.0984251968503935,12.50787401574803
+2026-12-28 01:10:00+00:00,2.44,2.665,46,NW,Slight Chance Rain Showers,False,6.0,0.1102362204724409,KILM,0.785,78.5,waning_gibbous,1.669291338582677,2.1889763779527556,12.61811023622047
+2026-12-28 01:15:00+00:00,2.55,2.665,46,NW,Slight Chance Rain Showers,False,6.0,0.1102362204724409,KILM,0.785,78.5,waning_gibbous,1.779527559055118,2.2992125984251963,12.728346456692911
+2026-12-28 01:20:00+00:00,2.65,2.665,46,NW,Slight Chance Rain Showers,False,6.0,0.0,KILM,0.785,78.5,waning_gibbous,1.779527559055118,2.2992125984251963,12.728346456692911
+2026-12-28 01:25:00+00:00,2.74,2.665,46,NW,Slight Chance Rain Showers,False,6.0,0.0,KILM,0.785,78.5,waning_gibbous,1.779527559055118,2.2992125984251963,12.728346456692911
+2026-12-28 01:35:00+00:00,3.0,3.538,45,NW,Slight Chance Rain Showers,False,6.0,0.0,KILM,0.781,78.1,waning_gibbous,1.779527559055118,2.2992125984251963,12.728346456692911
